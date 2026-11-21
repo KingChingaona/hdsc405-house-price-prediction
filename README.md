@@ -4,7 +4,9 @@
 
 A multimodal deep learning project that predicts asking prices of
 Zimbabwean residential properties by fusing tabular features, image
-features (CNN), and text features (transformer).
+features (CNN), and text features (transformer).> \*\*Repository:\*\* https://github.com/KingChingaona/hdsc405-house-price-prediction
+
+
 
 ## Abstract
 
@@ -18,3 +20,6 @@ multimodal model achieves **test R² = 0.7873**, improving on a Ridge
 baseline (R² = 0.7548) by **+3.25 percentage points**.
 
 ## Repository layout
+
+
+
