@@ -1,0 +1,46 @@
+variable,category,count,share
+city,Harare,2227,75.5%
+city,Bulawayo,300,10.2%
+city,Ruwa,99,3.4%
+city,Chitungwiza,66,2.2%
+city,Norton,39,1.3%
+city,Victoria Falls,31,1.1%
+city,Mutare,25,0.8%
+city,Gweru,22,0.7%
+city,Kariba,21,0.7%
+city,Chinhoyi,13,0.4%
+city,Nyabira,9,0.3%
+city,Christon Bank,9,0.3%
+city,Beitbridge,8,0.3%
+city,Damofalls,7,0.2%
+city,Kadoma,7,0.2%
+city,Marondera,7,0.2%
+city,Masvingo,7,0.2%
+city,Binga,5,0.2%
+city,Lake Chivero,5,0.2%
+city,Kwekwe,4,0.1%
+city,Bindura,4,0.1%
+city,Beatrice,4,0.1%
+city,Seke,3,0.1%
+city,Chegutu,2,0.1%
+city,Redcliff,2,0.1%
+city,Chiredzi,2,0.1%
+city,Nyanga,2,0.1%
+city,Chimanimani,2,0.1%
+city,Centenary,2,0.1%
+city,Chivhu,2,0.1%
+city,Vumba,2,0.1%
+city,Juliasdale,2,0.1%
+city,Msuna,2,0.1%
+city,Banket,1,0.0%
+city,Rusape,1,0.0%
+city,Mozambique,1,0.0%
+city,Gwanda,1,0.0%
+city,Shamva,1,0.0%
+city,Deka,1,0.0%
+city,Zvishavane,1,0.0%
+city,Mazowe,1,0.0%
+house_type,houses,2171,73.6%
+house_type,flats-apartments,332,11.3%
+house_type,townhouses,311,10.5%
+house_type,garden-flats,136,4.6%

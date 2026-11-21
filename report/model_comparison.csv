@@ -1,0 +1,7 @@
+model,split,R2,RMSE_log,MAE_log,RMSE_usd,MAE_usd
+Linear (Step 9),train,0.8349,0.379,0.2742,197851,87683
+Linear (Step 9),val,0.7373,0.5009,0.3172,3277465,285488
+Linear (Step 9),test,0.7548,0.4367,0.3028,254206,91798
+Multimodal (Ridge + Residual),train,0.775,0.4425,0.323,202816,95841
+Multimodal (Ridge + Residual),val,0.7563,0.4824,0.2991,1073611,156522
+Multimodal (Ridge + Residual),test,0.7873,0.4068,0.276,240610,84173

@@ -1,0 +1,79 @@
+
+==============================================================================
+STEP 7 — CLEANING & SPLIT
+==============================================================================
+Input : C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\data\processed\listings_clean.csv
+Rows loaded : 2,985
+
+==============================================================================
+1. BASE CLEANING
+==============================================================================
+  Drop city='South Africa'        : -  16   → 2,969
+  Drop price < $2,000 or > $5,000,000 : -   0   → 2,969
+  Drop bedrooms outside [1,20]   : -   0   → 2,969
+  Drop non-USD                    : -   0   → 2,969
+  Drop empty description          : -   0   → 2,969
+  Drop no-photo rows              : -  19   → 2,950
+
+==============================================================================
+2. GPS SANITY (drop rows with nonsense coordinates)
+==============================================================================
+  Set    1 impossible GPS coords to NaN (rows kept)
+  has_gps == 1 : 1,574 / 2,950
+
+==============================================================================
+3. FEATURE ENGINEERING
+==============================================================================
+  Added: log_price, price_per_sqm, bed_bath_ratio, desc_word_count,
+         has_gps, has_floor_size, has_land_size,
+         is_harare, is_bulawayo, is_other_city,
+         type_houses, type_townhouses, type_flats_apartments, type_garden_flats
+
+==============================================================================
+4. PHOTO PATH RESOLUTION
+==============================================================================
+  photo_path_1 populated: 2,950 / 2,950
+
+==============================================================================
+5. SUBURB TARGET ENCODING (fit on TRAIN ONLY, applied to all)
+==============================================================================
+  Split sizes → train 2,360  val 295  test 295
+  suburb_te populated (train/val/test): 2,360 / 295 / 295
+
+==============================================================================
+6. COLUMN SELECTION
+==============================================================================
+  Columns kept: 49
+
+==============================================================================
+7. SAVE SPLITS
+==============================================================================
+  train.csv   : 2,360 rows  (C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\data\processed\train.csv)
+  val.csv     : 295 rows  (C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\data\processed\val.csv)
+  test.csv    : 295 rows  (C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\data\processed\test.csv)
+
+==============================================================================
+8. EDA PLOTS
+==============================================================================
+
+==============================================================================
+9. FINAL SUMMARY
+==============================================================================
+  Input rows (validated)  : 2,985
+  Final rows (usable)     : 2,950
+  Train / Val / Test rows : 2,360 / 295 / 295
+  Mean price              : $290,778
+  Median price            : $185,000
+  Std price               : $342,413
+  House types             : {'houses': 2171, 'flats-apartments': 332, 'townhouses': 311, 'garden-flats': 136}
+  Rows with photo_path_1  : 2,950
+
+Files written:
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\data\processed\train.csv
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\data\processed\val.csv
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\data\processed\test.csv
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\report\figures\01_price_distribution.png
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\report\figures\03_price_by_city.png
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\report\figures\04_price_by_house_type.png
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\report\figures\05_numeric_correlation.png
+  C:\Users\user\Documents\@UZ\HDSC Year 4 Semester 1\Deep Learning HDSC405\Assignment\Answers\house-price-project\report\figures\06_gps_scatter.png

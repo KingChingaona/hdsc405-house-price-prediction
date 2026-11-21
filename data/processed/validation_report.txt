@@ -1,0 +1,147 @@
+==============================================================================
+DATASET VALIDATION REPORT — HDSC405 House Price Project
+==============================================================================
+
+FINAL ROWS IN CLEAN DATASET: 2,985
+Input file      : listings.csv
+Rows on disk    : 3,007
+
+==============================================================================
+1. DEDUPLICATION
+==============================================================================
+  removed duplicate listing_ids: 0
+  rows remaining             : 3,007
+
+==============================================================================
+2. NUMERIC COERCION
+==============================================================================
+  coerced 10 columns to numeric
+
+==============================================================================
+3. REQUIRED FIELDS (must be present for modelling)
+==============================================================================
+  price_usd          present in 3,007/3,007  (-0)
+  bedrooms           present in 3,005/3,007  (-2)
+  suburb             present in 3,005/3,005  (-0)
+  city               present in 3,005/3,005  (-0)
+  description        present in 2,997/3,005  (-8)
+
+==============================================================================
+4. PRICE PLAUSIBILITY
+==============================================================================
+  kept price range $2,000–$5,000,000: 2,993  (-4)
+
+==============================================================================
+5. BEDROOM / BATHROOM BOUNDS
+==============================================================================
+  bedrooms     kept [0,20] or missing: 2,987  (-6)
+  bathrooms    kept [0,20] or missing: 2,985  (-2)
+
+==============================================================================
+6. FLOOR / LAND SIZE SANITY (values set to NaN, rows kept)
+==============================================================================
+  floor_size_sqm implausible: 163 set to NaN
+  land_size_sqm implausible : 1 set to NaN
+
+==============================================================================
+7. PRICE OUTLIERS (flagged, not removed)
+==============================================================================
+  1st percentile price: $25,000
+  99th percentile     : $2,000,000
+  flagged 55 rows → outliers_flagged.csv
+  (flagged rows REMAIN in listings_clean.csv — the notebook decides)
+
+==============================================================================
+8. COLUMN FILL RATES (cleaned dataset)
+==============================================================================
+  url                    2,985/2,985  (100.0%)
+  scrape_date            2,985/2,985  (100.0%)
+  scrape_time            2,985/2,985  (100.0%)
+  date_posted            2,985/2,985  (100.0%)
+  price_usd              2,985/2,985  (100.0%)
+  price_currency_raw     2,985/2,985  (100.0%)
+  title                  2,985/2,985  (100.0%)
+  house_type             2,985/2,985  (100.0%)
+  bedrooms               2,985/2,985  (100.0%)
+  bathrooms              2,704/2,985  ( 90.6%)
+  garages                   65/2,985  (  2.2%)
+  lounges                  533/2,985  ( 17.9%)
+  floor_size_sqm         2,504/2,985  ( 83.9%)
+  land_size_sqm          1,271/2,985  ( 42.6%)
+  city                   2,985/2,985  (100.0%)
+  suburb                 2,985/2,985  (100.0%)
+  area                   2,985/2,985  (100.0%)
+  latitude               1,584/2,985  ( 53.1%)
+  longitude              1,584/2,985  ( 53.1%)
+  description            2,985/2,985  (100.0%)
+  agency_name            2,985/2,985  (100.0%)
+  agency_slug            2,921/2,985  ( 97.9%)
+  n_photos_found         2,985/2,985  (100.0%)
+  photo_files            2,966/2,985  ( 99.4%)
+  borehole               2,985/2,985  (100.0%)
+  swimming_pool          2,985/2,985  (100.0%)
+  solar_system           2,985/2,985  (100.0%)
+  generator              2,985/2,985  (100.0%)
+  electric_fence         2,985/2,985  (100.0%)
+  cctv                   2,985/2,985  (100.0%)
+  alarm_system           2,985/2,985  (100.0%)
+  automated_gate         2,985/2,985  (100.0%)
+  cottage                2,985/2,985  (100.0%)
+  gazebo                 2,985/2,985  (100.0%)
+  tennis_court           2,985/2,985  (100.0%)
+  study_room             2,985/2,985  (100.0%)
+  dining_room            2,985/2,985  (100.0%)
+  family_room            2,985/2,985  (100.0%)
+  walk_in_closet         2,985/2,985  (100.0%)
+  corner_stand           2,985/2,985  (100.0%)
+  gym                    2,985/2,985  (100.0%)
+  solar_geyser           2,985/2,985  (100.0%)
+  smart_home             2,985/2,985  (100.0%)
+
+==============================================================================
+9. NUMERIC DESCRIPTIVES
+==============================================================================
+  price_usd          n=2,985  min=    4000.0  median=  182000.0  max=   3400000.0
+  bedrooms           n=2,985  min=       1.0  median=       4.0  max=        18.0
+  bathrooms          n=2,704  min=       1.0  median=       2.0  max=        13.0
+  floor_size_sqm     n=2,504  min=      15.0  median=     280.0  max=      4833.0
+  land_size_sqm      n=1,271  min=      59.0  median=    1237.0  max=    157828.0
+  latitude           n=1,584  min=     -25.8  median=     -17.8  max=        85.1
+  longitude          n=1,584  min=    -180.0  median=      31.0  max=        32.7
+
+==============================================================================
+10. TOP CATEGORIES
+==============================================================================
+
+  city:
+    Harare                              2,240
+    Bulawayo                              304
+    Ruwa                                  100
+    Chitungwiza                            66
+    Norton                                 39
+    Victoria Falls                         31
+    Mutare                                 25
+    Gweru                                  23
+    Kariba                                 21
+    South Africa                           16
+
+  house_type:
+    houses                              2,192
+    flats-apartments                      344
+    townhouses                            311
+    garden-flats                          138
+
+==============================================================================
+11. PHOTO COVERAGE
+==============================================================================
+  total JPEG files         : 8,879
+  listing_ids with ≥1 photo: 2,987
+  listings in dataset      : 2,985
+  listings with 0 photos   : 0
+
+==============================================================================
+12. SPARSE COLUMNS (excluded from model features)
+==============================================================================
+  garages               65/2,985  (  2.2%)  — raw only, excluded from model
+  lounges              533/2,985  ( 17.9%)  — raw only, excluded from model
+  land_size_sqm      1,271/2,985  ( 42.6%)  — raw only, excluded from model

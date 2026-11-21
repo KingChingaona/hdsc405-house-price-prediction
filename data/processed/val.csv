@@ -1,0 +1,707 @@
+listing_id,url,scrape_date,price_usd,house_type,bedrooms,bathrooms,floor_size_sqm,land_size_sqm,city,suburb,latitude,longitude,description,photo_files,borehole,swimming_pool,solar_system,generator,electric_fence,cctv,alarm_system,automated_gate,cottage,gazebo,tennis_court,study_room,dining_room,family_room,walk_in_closet,corner_stand,gym,solar_geyser,smart_home,has_gps,log_price,price_per_sqm,has_floor_size,has_land_size,desc_word_count,bed_bath_ratio,is_harare,is_bulawayo,is_other_city,type_houses,type_townhouses,type_flats_apartments,type_garden_flats,photo_path_1
+IPPR249809,https://www.property.co.zw/for-sale/houses-ippr249809,2026-11-20,115000.0,houses,4.0,2.0,500.0,,Harare,Mainway Meadows,,,"This well-designed home offers a spacious kitchen fitted with a double-basin sink, a dining area, and a separate toilet for convenience. The property features four",IPPR249809_1.jpg|IPPR249809_2.jpg|IPPR249809_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.652687407345388,230.0,1,0,25,2.0,1,0,0,1,0,0,0,images/IPPR249809_1.jpg
+PHL247643,https://www.property.co.zw/for-sale/houses-phl247643,2026-11-20,70000.0,houses,4.0,2.0,200.0,300.0,Harare,Granary Park,-17.851010000000002,30.887705,"Solid family home in Granary Park, Harare High Density — 4 bedrooms, 2 bathrooms on a 300 m² stand with 200 m² building area. Well-maintained exterior painted a",PHL247643_1.jpg|PHL247643_2.jpg|PHL247643_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.156250521031495,350.0,1,1,28,2.0,1,0,0,1,0,0,0,images/PHL247643_1.jpg
+LEG223928,https://www.property.co.zw/for-sale/flats-apartments-leg223928,2026-11-20,155000.0,flats-apartments,4.0,1.0,141.0,450.0,Harare,Hatfield,-17.87245,31.107303,"This 4-bedroom cluster home in Hudson Mews, Hatfield sits on 450sqm with a well-designed 141sqm built-up area, offering spacious living with a main ensuite and",LEG223928_1.jpg|LEG223928_2.jpg|LEG223928_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.951180395901384,1099.290780141844,1,1,25,4.0,1,0,0,0,0,1,0,images/LEG223928_1.jpg
+KNP246628,https://www.property.co.zw/for-sale/houses-knp246628,2026-11-20,320000.0,houses,7.0,4.0,400.0,,Lake Chivero,Lake Chivero,,,A large property on two acres waiting for the right buyer to take over and make their vision come true.Ideal location for a wellness retreat where families can,KNP246628_1.jpg|KNP246628_2.jpg|KNP246628_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.676076274775909,800.0,1,0,28,1.75,0,0,1,1,0,0,0,images/KNP246628_1.jpg
+APS258812,https://www.property.co.zw/for-sale/houses-aps258812,2026-11-20,160000.0,houses,4.0,3.0,,,Harare,Fairview,,,"Stylish design 4 bed home, 85% completed. To finish to your own taste! Comprising 4 bedrooms, main ensuite, family bathroom, guest toilet, lounge with separate",APS258812_1.jpg|APS258812_2.jpg|APS258812_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.982929094215963,,0,0,25,1.3333333333333333,1,0,0,1,0,0,0,images/APS258812_1.jpg
+SYR250916,https://www.property.co.zw/for-sale/houses-syr250916,2026-11-20,250000.0,houses,3.0,1.0,3965.0,3965.0,Harare,Hatfield,-17.87111,31.10811,"Hatfield house for sale
+3 bedrooms
+Kitchen
+Lounge
+Deed
+Sitting on 3965sqm
+Asking for $250 000",SYR250916_1.jpg|SYR250916_2.jpg|SYR250916_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.429216196844383,63.05170239596469,1,1,16,3.0,1,0,0,1,0,0,0,images/SYR250916_1.jpg
+SEF247578,https://www.property.co.zw/for-sale/houses-sef247578,2026-11-20,220000.0,houses,4.0,2.0,,,Bulawayo,Burnside,-20.216148,28.617041,"Nestled within a quiet and established neighborhood, this impressive 4-bedroom residence offers a unique blend of sustainable living and expansive potential. The",SEF247578_1.jpg|SEF247578_2.jpg|SEF247578_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.301382825334498,,0,0,22,2.0,0,1,0,1,0,0,0,images/SEF247578_1.jpg
+GAT247715,https://www.property.co.zw/for-sale/townhouses-gat247715,2026-11-21,110000.0,townhouses,3.0,2.0,90.0,,Harare,Greendale,-17.819103,31.12213,Greendale presents an excellent investment opportunity with this modern semi-detached cluster apartment located within an exclusive development of only 12 units.,GAT247715_1.jpg|GAT247715_2.jpg|GAT247715_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.608235644774552,1222.2222222222222,1,0,21,1.5,1,0,0,0,1,0,0,images/GAT247715_1.jpg
+RRT232338,https://www.property.co.zw/for-sale/houses-rrt232338,2026-11-20,1500000.0,houses,5.0,2.0,,,Harare,Chisipite,-17.793396,31.126328,"Looking for a huge plot in a PRIME AREA? This massive piece of land is perfect for redevelopment. The existing house can be renovated, repurposed - your",RRT232338_1.jpg|RRT232338_2.jpg|RRT232338_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,14.22097566607244,,0,0,27,2.5,1,0,0,1,0,0,0,images/RRT232338_1.jpg
+PGP212875,https://www.property.co.zw/for-sale/houses-pgp212875,2026-11-20,900000.0,houses,3.0,1.0,200.0,,Harare,Avenues,-17.821384,31.059723,"Commercial Opportunity...
+This Grande Dame has the original, beautiful pressed tin ceilings and Oregon pine flooring! 
+It would be hard to get more prime than",PGP212875_1.jpg|PGP212875_2.jpg|PGP212875_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.710150042306449,4500.0,1,0,25,3.0,1,0,0,1,0,0,0,images/PGP212875_1.jpg
+KFK228811,https://www.property.co.zw/for-sale/houses-kfk228811,2026-11-20,120000.0,houses,6.0,5.0,150.0,,Harare,Msasa Park,-17.854842,31.112251,"Step into comfort and space with this beautifully designed 6-bedroom home, perfect for a large family or those seeking a modern, well-appointed residence. With",KFK228811_1.jpg|KFK228811_2.jpg|KFK228811_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.695247021764184,800.0,1,0,24,1.2,1,0,0,1,0,0,0,images/KFK228811_1.jpg
+GAT258085,https://www.property.co.zw/for-sale/flats-apartments-gat258085,2026-11-20,60000.0,flats-apartments,3.0,,100.0,,Harare,Tynwald,-18.91129,28.996383,"Discover comfortable and convenient living in this well-designed apartment in the desirable suburb of Tynwald North.
+
+Property Features:
+-3 bedrooms
+-Separate",GAT258085_1.jpg|GAT258085_2.jpg|GAT258085_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.002099841204238,600.0,1,0,21,3.0,1,0,0,0,0,1,0,images/GAT258085_1.jpg
+PGP251269,https://www.property.co.zw/for-sale/townhouses-pgp251269,2026-11-21,195000.0,townhouses,3.0,2.0,160.0,340.0,Harare,Arlington,-17.894177000000003,31.078222,"Set on a 340sqm stand, this newly built cluster home has been thoughtfully designed to offer contemporary style, everyday comfort and exceptional functionality. A",PGP251269_1.jpg|PGP251269_2.jpg|PGP251269_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.180754837545884,1218.75,1,1,24,1.5,1,0,0,0,1,0,0,images/PGP251269_1.jpg
+SMY249215,https://www.property.co.zw/for-sale/houses-smy249215,2026-11-20,75000.0,houses,2.0,1.0,180.0,,Harare,Rydale Ridge Park,-17.866667,30.866422,"Rydale Ridge Park - Brick under tile cottage comprising of 2 bedrooms, lounge, kitchen and bathroom/toilet.  
+
+Lock-up garage with 2 rooms attached.
+
+Carport.",SMY249215_1.jpg|SMY249215_2.jpg|SMY249215_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,11.225243392518447,416.6666666666667,1,0,23,2.0,1,0,0,1,0,0,0,images/SMY249215_1.jpg
+GAT243977,https://www.property.co.zw/for-sale/houses-gat243977,2026-11-20,200000.0,houses,7.0,6.0,675.0,,Harare,Fairview,-17.757619000000002,30.980592,"An outstanding investment opportunity in the rapidly developing Cyber City area, just moments away from the New Parliament.
+
+This incomplete double storey home,",GAT243977_1.jpg|GAT243977_2.jpg|GAT243977_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.206072645530174,296.2962962962963,1,0,23,1.1666666666666667,1,0,0,1,0,0,0,images/GAT243977_1.jpg
+ROSH243090,https://www.property.co.zw/for-sale/garden-flats-rosh243090,2026-11-20,155000.0,garden-flats,2.0,1.0,300.0,,Harare,Avondale,-17.794143,31.035061,"Discover a rare opportunity to own a stylish two-bedroom garden flat in Avondale, one of Harares most sought-after residential neighborhoods. Situated on a private",ROSH243090_1.jpg|ROSH243090_2.jpg|ROSH243090_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.951180395901384,516.6666666666666,1,0,24,2.0,1,0,0,0,0,0,1,images/ROSH243090_1.jpg
+PGP232777,https://www.property.co.zw/for-sale/houses-pgp232777,2026-11-20,245000.0,houses,8.0,8.0,,,Bulawayo,Selbourne Park,,,"This fully functional Air BnB property is a remarkable investment opportunity, boasting 8 spacious bedrooms, each with an en-suite bathroom and air conditioners,",PGP232777_1.jpg|PGP232777_2.jpg|PGP232777_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.409013489526863,,0,0,23,1.0,0,1,0,1,0,0,0,images/PGP232777_1.jpg
+CPC225920,https://www.property.co.zw/for-sale/flats-apartments-cpc225920,2026-11-20,200000.0,flats-apartments,3.0,3.0,300.0,,Harare,Glen Lorne,,,"*Glenlorne off Glen helen way 250k*
+Modern and beautiful 3 bedroomed flat
+2 ensuites s
+sep lounge and dining
+Kitchen
+all bedrooms with balcony
+space for a",CPC225920_1.jpg|CPC225920_2.jpg|CPC225920_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.206072645530174,666.6666666666666,1,0,27,1.0,1,0,0,0,0,1,0,images/CPC225920_1.jpg
+RWS250835,https://www.property.co.zw/for-sale/flats-apartments-rws250835,2026-11-20,250000.0,flats-apartments,4.0,3.0,130.0,,Harare,Highlands,-17.789173,31.103424,"Incomplete modern double-storey cluster home in an exclusive 8-unit development.
+
+Offering 4 bedrooms, including 2 en-suite bedrooms, an open-plan kitchen and",RWS250835_1.jpg|RWS250835_2.jpg|RWS250835_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.429216196844383,1923.076923076923,1,0,21,1.3333333333333333,1,0,0,0,0,1,0,images/RWS250835_1.jpg
+OAS239569,https://www.property.co.zw/for-sale/flats-apartments-oas239569,2026-11-20,230000.0,flats-apartments,5.0,4.0,400.0,,Harare,Carrick Creagh,,,"Oasis Realty is pleased to present an unfinished luxury villa located within the prestigious and secure Carrick Creagh Estate, offering a rare opportunity to",OAS239569_1.jpg|OAS239569_2.jpg|OAS239569_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.345834587905333,575.0,1,0,24,1.25,1,0,0,0,0,1,0,images/OAS239569_1.jpg
+BNJR256031,https://www.property.co.zw/for-sale/houses-bnjr256031,2026-11-20,280000.0,houses,4.0,3.0,185.0,,Harare,Greendale,-17.825886,31.110633,"Currently selling off plan, is this development situated in Rhodesville, Greendale that offers 10 residential 4 bedroom homes, all with high spec appointment,",BNJR256031_1.jpg|BNJR256031_2.jpg|BNJR256031_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.542544882151386,1513.5135135135135,1,0,23,1.3333333333333333,1,0,0,1,0,0,0,images/BNJR256031_1.jpg
+JSPP226207,https://www.property.co.zw/for-sale/townhouses-jspp226207,2026-11-21,70000.0,townhouses,4.0,4.0,350.0,2000.0,Harare,Charlotte Brooke,,,"Perched on a generous 2000 sqm plot in the serene heart of Charlotte Brooke, this semi-finished gem beckons with promise and poise. Its crisp roofline, adorned in",JSPP226207_1.jpg|JSPP226207_2.jpg|JSPP226207_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.156250521031495,200.0,1,1,27,1.0,1,0,0,0,1,0,0,images/JSPP226207_1.jpg
+SBY247456,https://www.property.co.zw/for-sale/houses-sby247456,2026-11-20,110000.0,houses,5.0,,300.0,,Harare,Zimre Park,,,"This newly 5 bedroom home, with modern open plan  spacious lounge and kitchen, dinning , 3 toilets, ensuite with walk in closet. perfect for large families,",SBY247456_1.jpg|SBY247456_2.jpg|SBY247456_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,11.608235644774552,366.6666666666667,1,0,26,5.0,1,0,0,1,0,0,0,images/SBY247456_1.jpg
+TRM258017,https://www.property.co.zw/for-sale/houses-trm258017,2026-11-21,16000.0,houses,1.0,,18.0,250.0,Harare,Hatcliffe,,,"A 250 SQM residential stand is available for sale in the High Density surburb of Hatcliffe,Harare complete with a 2 roomed cottage.
+
+The property offers an",TRM258017_1.jpg|TRM258017_2.jpg|TRM258017_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,9.680344001221918,888.8888888888889,1,1,26,1.0,1,0,0,1,0,0,0,images/TRM258017_1.jpg
+OYS207391,https://www.property.co.zw/for-sale/houses-oys207391,2026-11-20,110000.0,houses,4.0,2.0,,,Marondera,Marondera,,,Incomplete plastered  and unroofed four bedroomed house to finish to own taste with a cottage,OYS207391_1.jpg|OYS207391_2.jpg|OYS207391_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,11.608235644774552,,0,0,15,2.0,0,0,1,1,0,0,0,images/OYS207391_1.jpg
+PNET259285,https://www.property.co.zw/for-sale/garden-flats-pnet259285,2026-11-20,140000.0,garden-flats,2.0,2.0,180.0,,Harare,Avondale West,,,"# AVONDALE – BRAND NEW MODERN CLUSTER HOMES FOR SALE
+
+**A Choice of 2 Units | Full Title Deeds | Vacant & Ready for Occupation**
+
+An excellent opportunity to",PNET259285_1.jpg|PNET259285_2.jpg|PNET259285_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.84939770159144,777.7777777777778,1,0,29,1.0,1,0,0,0,0,0,1,images/PNET259285_1.jpg
+THRE255789,https://www.property.co.zw/for-sale/houses-thre255789,2026-11-21,125000.0,houses,4.0,3.0,350.0,515.0,Harare,Waterfalls,,,"Spacious 4-bedroom, 3-bathroom family home for sale in Waterfalls (Harare South) on a 515 m² stand with 350 m² living space — ideal for a growing family or smart",THRE255789_1.jpg|THRE255789_2.jpg|THRE255789_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.736069016284437,357.14285714285717,1,1,29,1.3333333333333333,1,0,0,1,0,0,0,images/THRE255789_1.jpg
+HLX206731,https://www.property.co.zw/for-sale/flats-apartments-hlx206731,2026-11-20,440000.0,flats-apartments,4.0,3.0,350.0,,Harare,Helensvale,,,"Located in the heart of Helensvale, are these newly finished cluster homes. Nestled in a complex of 16, these units offer premium living in a secure location.",HLX206731_1.jpg|HLX206731_2.jpg|HLX206731_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.994530005894443,1257.142857142857,1,0,27,1.3333333333333333,1,0,0,0,0,1,0,images/HLX206731_1.jpg
+THRE253351,https://www.property.co.zw/for-sale/houses-thre253351,2026-11-21,585000.0,houses,5.0,3.0,600.0,4050.0,Harare,Ballantyne Park,-17.765118,31.105976,"Close to St Johns College 
+
+Spacious double storey home in sought-after Ballantyne Park, Harare North. Set on a generous 4,050 m² stand, this solid five-bedroom,",THRE253351_1.jpg|THRE253351_2.jpg|THRE253351_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.279367126213993,975.0,1,1,25,1.6666666666666667,1,0,0,1,0,0,0,images/THRE253351_1.jpg
+GLRE256553,https://www.property.co.zw/for-sale/flats-apartments-glre256553,2026-11-20,165000.0,flats-apartments,2.0,1.0,250.0,,Harare,Avondale,-17.7944,31.031909,"*AVONDALE - 2ND STREET EXTENSION*
+*2-BED DUPLEX GARDEN FLAT FOR SALE - $165K*
+
+Just 1km from Avondale Shops! King George & Aberdeen Rd
+
+? *Why this one is",GLRE256553_1.jpg|GLRE256553_2.jpg|GLRE256553_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.013700752882718,660.0,1,0,28,2.0,1,0,0,0,0,1,0,images/GLRE256553_1.jpg
+RWS249231,https://www.property.co.zw/for-sale/houses-rws249231,2026-11-20,90000.0,houses,4.0,2.0,300.0,,Harare,Zimre Park,,,"ZIMRE PARK NEWLY BUILT HOUSE FOR SALE (INCOMPLETE)
+4 beds MES with partio and Ensuite for guest bedroom, kitchen with pantry,dining area, 2 lounges,seperate",RWS249231_1.jpg|RWS249231_2.jpg|RWS249231_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.407564949312402,300.0,1,0,24,2.0,1,0,0,1,0,0,0,images/RWS249231_1.jpg
+LEG253476,https://www.property.co.zw/for-sale/houses-leg253476,2026-11-20,103000.0,houses,5.0,3.0,350.0,625.0,Harare,Zimre Park,-17.86327,31.211261,"Spacious 5-bedroom, 3-bath family home for sale in Zimre Park, Harare East. Set on a 625 m² stand , this solid two-storey property offers generous living space and",LEG253476_1.jpg|LEG253476_2.jpg|LEG253476_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.542484267211773,294.2857142857143,1,1,28,1.6666666666666667,1,0,0,1,0,0,0,images/LEG253476_1.jpg
+SEF257392,https://www.property.co.zw/for-sale/houses-sef257392,2026-11-20,100000.0,houses,3.0,2.0,200.0,350.0,Harare,Cold Comfort,-17.825979,30.95119,"Modern three-bedroom, two-bathroom home for sale in Cold Comfort, Harare West  on — 350 m² under a developer cession. Light-filled and contemporary, the property",SEF257392_1.jpg|SEF257392_2.jpg|SEF257392_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.512925464970229,500.0,1,1,24,1.5,1,0,0,1,0,0,0,images/SEF257392_1.jpg
+MAC252695,https://www.property.co.zw/for-sale/houses-mac252695,2026-11-20,60000.0,houses,3.0,2.0,140.0,150.0,Harare,Kuwadzana,-17.826934,30.892382,"Charming, secure 3-bedroom, 2-bathroom home for sale in Kuwadzana, Harare High Density — ideal for a growing family or savvy investor. Set on a compact 150 m²",MAC252695_1.jpg|MAC252695_2.jpg|MAC252695_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.002099841204238,428.57142857142856,1,1,27,1.5,1,0,0,1,0,0,0,images/MAC252695_1.jpg
+PRCL251797,https://www.property.co.zw/for-sale/flats-apartments-prcl251797,2026-11-20,100000.0,flats-apartments,3.0,2.0,100.0,,Harare,Logan Park,,,"4 double storey duplex units comprising of 3 beds, main bedroom with ensuite and a scenery balcony, open plan lounge, dining and kitchen. These apartments are sold",PRCL251797_1.jpg|PRCL251797_2.jpg|PRCL251797_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.512925464970229,1000.0,1,0,27,1.5,1,0,0,0,0,1,0,images/PRCL251797_1.jpg
+BRE183834,https://www.property.co.zw/for-sale/houses-bre183834,2026-11-20,30000.0,houses,2.0,1.0,,,Beitbridge,Beitbridge,-22.208834,29.985252,"Newly built 2 beds core house for sale in Beitbridge ZNA side, council cession..",BRE183834_1.jpg|BRE183834_2.jpg|BRE183834_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.308952660644293,,0,0,14,2.0,0,0,1,1,0,0,0,images/BRE183834_1.jpg
+WLP252403,https://www.property.co.zw/for-sale/houses-wlp252403,2026-11-21,110000.0,houses,4.0,,250.0,,Harare,Mainway Meadows,,,"Mainway Meadows house comprising of 4 bedrooms ,ensuite , walk in closet , 2 lounges ,modern fitted kitchen,scullery , pantry , guest bathroom and toilet , solar",WLP252403_1.jpg|WLP252403_2.jpg|WLP252403_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,11.608235644774552,440.0,1,0,27,4.0,1,0,0,1,0,0,0,images/WLP252403_1.jpg
+CDEL259127,https://www.property.co.zw/for-sale/houses-cdel259127,2026-11-20,850000.0,houses,5.0,4.0,500.0,,Harare,Borrowdale Brooke,-17.714538,31.142311,"Situated in the prestigious and highly sought-after Borrowdale Brooke, this impressive residence offers exceptional space, privacy and versatility, making it the",CDEL259127_1.jpg|CDEL259127_2.jpg|CDEL259127_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.652991628466498,1700.0,1,0,21,1.25,1,0,0,1,0,0,0,images/CDEL259127_1.jpg
+HEE253759,https://www.property.co.zw/for-sale/houses-hee253759,2026-11-20,1500000.0,houses,7.0,6.0,799.0,,Harare,Mount Pleasant,,,"Prestigious Mount Pleasant Residence US$1,500,000
+An exceptional residence of distinction, offering grand proportions, luxurious accommodation and outstanding",HEE253759_1.jpg|HEE253759_2.jpg|HEE253759_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14.22097566607244,1877.3466833541927,1,0,17,1.1666666666666667,1,0,0,1,0,0,0,images/HEE253759_1.jpg
+T29257472,https://www.property.co.zw/for-sale/houses-t29257472,2026-11-20,400000.0,houses,5.0,5.0,400.0,1800.0,Harare,Mount Pleasant Heights,-17.714849,31.038149,"MT PLEASANT HEIGHTS – HARARE
+
+Land Size        ??1800m²
+Asking Price   ?? US$400 000
+Status              ?? Ready For Title Deed
+Current Use",T29257472_1.jpg|T29257472_2.jpg|T29257472_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.89921982609012,1000.0,1,1,21,1.0,1,0,0,1,0,0,0,images/T29257472_1.jpg
+RWS252493,https://www.property.co.zw/for-sale/townhouses-rws252493,2026-11-21,125000.0,townhouses,3.0,2.0,180.0,180.0,Harare,Parktown,,,"Stylish 3-bedroom, 2-bath townhouse in a secure Parktown complex — a smart investment or family home offering 180 m² of comfortable living on a 500 m² stand. As",RWS252493_1.jpg|RWS252493_2.jpg|RWS252493_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.736069016284437,694.4444444444445,1,1,28,1.5,1,0,0,0,1,0,0,images/RWS252493_1.jpg
+RWS255810,https://www.property.co.zw/for-sale/houses-rws255810,2026-11-20,600000.0,houses,6.0,4.0,2000.0,,Harare,Carrick Creagh,,,"NEW MANDATE | CARRICK CREAGH HOUSE FOR SALE
+
+Asking Price: US$600K Negotiable
+Title Deeds Available
+
+A spacious and well-positioned property set on a generous",RWS255810_1.jpg|RWS255810_2.jpg|RWS255810_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.304684934198283,300.0,1,0,24,1.5,1,0,0,1,0,0,0,images/RWS255810_1.jpg
+SEF220411,https://www.property.co.zw/for-sale/townhouses-sef220411,2026-11-21,190000.0,townhouses,4.0,2.0,197.0,350.0,Harare,Marlborough,-17.750376,31.003978,"Discover modern living in the heart of Marlborough, Harare West, with this stunning 4-bedroom townhouse complex for sale. Set on a generous 350 m² plot, this",SEF220411_1.jpg|SEF220411_2.jpg|SEF220411_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.154779351142624,964.4670050761422,1,1,26,2.0,1,0,0,0,1,0,0,images/SEF220411_1.jpg
+VENT242586,https://www.property.co.zw/for-sale/flats-apartments-vent242586,2026-11-20,95000.0,flats-apartments,4.0,2.0,500.0,,Harare,Waterfalls,,,"Situated in the secure and well-established suburb of Waterfalls, this cluster home offers a spacious layout with the opportunity to complete the finishes to your",VENT242586_1.jpg|VENT242586_2.jpg|VENT242586_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.461632170582678,190.0,1,0,25,2.0,1,0,0,0,0,1,0,images/VENT242586_1.jpg
+SYR251888,https://www.property.co.zw/for-sale/houses-syr251888,2026-11-20,650000.0,houses,4.0,4.0,,,Christon Bank,Christon Bank,-17.607277,30.999224,"Christon bank gem——————————-
+Asking 650,000 NON-NEGOTIABLE 
+House on the hill with views!!!
+
+The main house comprises:
+4 bedrooms main ensuite
+Lounge
+Dining",SYR251888_1.jpg|SYR251888_2.jpg|SYR251888_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,13.38472764187182,,0,0,22,1.0,0,0,1,1,0,0,0,images/SYR251888_1.jpg
+PLZP234587,https://www.property.co.zw/for-sale/houses-plzp234587,2026-11-20,270000.0,houses,5.0,4.0,397.0,,Harare,Hogerty Hill,-17.685919,31.118594,"This solid, modern brick-under-tile home features five well-appointed bedrooms, including a master bedroom and a guest bedroom, each with its own ensuite. The",PLZP234587_1.jpg|PLZP234587_2.jpg|PLZP234587_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.506177237980511,680.1007556675063,1,0,23,1.25,1,0,0,1,0,0,0,images/PLZP234587_1.jpg
+SYR258994,https://www.property.co.zw/for-sale/houses-syr258994,2026-11-20,300000.0,houses,5.0,3.0,1000.0,,Harare,Fairview,,,"Fairview $300k 
+5 beds, 2 en-suite, 2 lounges, office, open plan dining into modern kitchen with scullery and pantry, dlug, guest bathroom . 5KVa solar .",SYR258994_1.jpg|SYR258994_2.jpg|SYR258994_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.611537753638338,300.0,1,0,26,1.6666666666666667,1,0,0,1,0,0,0,images/SYR258994_1.jpg
+PRN249418,https://www.property.co.zw/for-sale/houses-prn249418,2026-11-20,75000.0,houses,5.0,2.0,,,Harare,Sandton Park,-17.725631,30.943432,"Offered as a ready-to-complete shell: 5 spacious bedrooms, 2 en-suite bathrooms with walk-in closets. Open-plan dining + lounge, plus kitchen, scullery, and",PRN249418_1.jpg|PRN249418_2.jpg|PRN249418_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,11.225243392518447,,0,0,22,2.5,1,0,0,1,0,0,0,images/PRN249418_1.jpg
+LAW257060,https://www.property.co.zw/for-sale/houses-law257060,2026-11-20,290000.0,houses,4.0,4.0,278.0,600.0,Harare,Pomona,,,"Sittting on 600 sqm, this cluster unit offers
+ 4 beds (all ensuite), open plan lounge, dinning-room kitchen. 
+ Kitchen has 2 stoves (gas and electrical),",LAW257060_1.jpg|LAW257060_2.jpg|LAW257060_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.577636201962656,1043.1654676258993,1,1,24,1.0,1,0,0,1,0,0,0,images/LAW257060_1.jpg
+AUR255948,https://www.property.co.zw/for-sale/flats-apartments-aur255948,2026-11-20,85000.0,flats-apartments,2.0,1.0,,,Harare,Avenues,,,"2-bedroom flat comprising a kitchen, lounge, balcony, two bedrooms, separate bathroom and toilet.
+
+Condition:
+The property has a solid structural foundation but",AUR255948_1.jpg|AUR255948_2.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.350406535472453,,0,0,22,2.0,1,0,0,0,0,1,0,images/AUR255948_1.jpg
+MAC258936,https://www.property.co.zw/for-sale/garden-flats-mac258936,2026-11-20,180000.0,garden-flats,3.0,1.0,160.0,,Harare,Greendale North,-17.793371,31.144492,"FINISHING STAGE: 80% Complete - SHELL Stage
+WHAT'S DONE:
+? Walled and Roofed
+? Aluminium Windows Fitted
+? Complete Ceilings
+? Electrical Wiring & Tubing",MAC258936_1.jpg|MAC258936_2.jpg|MAC258936_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.100712129872347,1125.0,1,0,25,3.0,1,0,0,0,0,0,1,images/MAC258936_1.jpg
+LAW247081,https://www.property.co.zw/for-sale/flats-apartments-law247081,2026-11-20,80000.0,flats-apartments,2.0,1.0,85.0,,Harare,Avenues,,,"Available is a neat flat on the 2nd floor comprising a compact fitted kitchen, family lounge, dining area, 2 bedrooms with bics and a bathroom. There is no complex",LAW247081_1.jpg|LAW247081_2.jpg|LAW247081_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,11.289781913656018,941.1764705882352,1,0,29,2.0,1,0,0,0,0,1,0,images/LAW247081_1.jpg
+TEH249057,https://www.property.co.zw/for-sale/houses-teh249057,2026-11-21,165000.0,houses,3.0,2.0,250.0,,Harare,Madokero,-17.792787,30.959687,"Madokero 165k,The house has the following features:
+Durawall
+Pavers
+Wifi
+Solar gyeser
+Solar system for backup
+Zesa connection
+Open space for resting
+Lawn",TEH249057_1.jpg|TEH249057_2.jpg|TEH249057_3.jpg,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.013700752882718,660.0,1,0,23,1.5,1,0,0,1,0,0,0,images/TEH249057_1.jpg
+SSPS258478,https://www.property.co.zw/for-sale/houses-ssps258478,2026-11-20,59000.0,houses,3.0,2.0,150.0,,Harare,Southlands,,,"Discover comfortable and convenient living at Rockside Gated Community, Southlands, Harare. Priced at US$59,000, this property is an ideal starter home for a",SSPS258478_1.jpg|SSPS258478_2.jpg|SSPS258478_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.985292722887856,393.3333333333333,1,0,23,1.5,1,0,0,1,0,0,0,images/SSPS258478_1.jpg
+TEH259866,https://www.property.co.zw/for-sale/houses-teh259866,2026-11-21,195000.0,houses,5.0,2.0,250.0,,Harare,Chadcombe,,,"A Captivating property in Chadcombe on an acre with 5 bedrooms main ensuite, Fitted kitchen, Lounge, dining, double Lock up garage, borehole and Solar.This modern",TEH259866_1.jpg|TEH259866_2.jpg|TEH259866_3.jpg,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.180754837545884,780.0,1,0,25,2.5,1,0,0,1,0,0,0,images/TEH259866_1.jpg
+PHL250754,https://www.property.co.zw/for-sale/houses-phl250754,2026-11-20,450000.0,houses,5.0,3.0,450.0,,Harare,Quinnington,,,"A home with Title Deeds set in Quinnington, Harare, with 5 bedrooms, 2 Ensuits, 2 lounges, modern fitted Kitchen, 2 Boreholes, 5KVA Solar System, Double Lock Up",PHL250754_1.jpg|PHL250754_2.jpg|PHL250754_3.jpg,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.017002861746503,1000.0,1,0,27,1.6666666666666667,1,0,0,1,0,0,0,images/PHL250754_1.jpg
+T27252158,https://www.property.co.zw/for-sale/houses-t27252158,2026-11-20,6500.0,houses,1.0,,15.0,250.0,Harare,Waterfalls,,,Available is a 250sqm stand with a one room cottage in Retreat Waterfalls. Toilet and well available. Under Cession.,T27252158_1.jpg|T27252158_2.jpg|T27252158_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,8.779557455883728,433.3333333333333,1,1,19,1.0,1,0,0,1,0,0,0,images/T27252158_1.jpg
+TEH252211,https://www.property.co.zw/for-sale/houses-teh252211,2026-11-21,300000.0,houses,4.0,2.0,250.0,,Harare,Borrowdale,,,"Location: Pomona, Borrowdale – Harare North
+Bedrooms: 4 ( ensuite)
+Bathrooms: 2
+ Lounges: 2 spacious lounges
+ Dining Room: Separate dining area
+ Kitchen:",TEH252211_1.jpg|TEH252211_2.jpg|TEH252211_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.611537753638338,1200.0,1,0,22,2.0,1,0,0,1,0,0,0,images/TEH252211_1.jpg
+NAL239763,https://www.property.co.zw/for-sale/houses-nal239763,2026-11-20,35000.0,houses,5.0,1.0,180.0,274.0,Chitungwiza,Chitungwiza,-18.001458000000003,31.039884,"Solid 5-bedroom, 1-bath family home in Chitungwiza on a 274 m² stand with 180 m² of living space — ideal for a growing family or investor. This single-storey house",NAL239763_1.jpg|NAL239763_2.jpg|NAL239763_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.46310334047155,194.44444444444446,1,1,29,5.0,0,0,1,1,0,0,0,images/NAL239763_1.jpg
+PRF258658,https://www.property.co.zw/for-sale/houses-prf258658,2026-11-20,20000.0,houses,1.0,1.0,70.0,70.0,Harare,Dzivarasekwa,,,Compact and affordable single-bedroom cottage in Dzivarasekwa — ideal for first-time buyers or investors. The 70 m² dwelling sits on a neat 150 m² stand and,PRF258658_1.jpg|PRF258658_2.jpg|PRF258658_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,9.903487552536127,285.7142857142857,1,1,26,1.0,1,0,0,1,0,0,0,images/PRF258658_1.jpg
+RRT249610,https://www.property.co.zw/for-sale/houses-rrt249610,2026-11-20,517000.0,houses,4.0,2.0,280.0,2000.0,Harare,Avondale,-17.786851,31.03609,"Spacious family home in sought-after Avondale, Harare North — 4 bedrooms, 2 bathrooms on a generous 2,000 m² stand with 280 m² under roof. This well-located",RRT249610_1.jpg|RRT249610_2.jpg|RRT249610_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.155798153490567,1846.4285714285713,1,1,26,2.0,1,0,0,1,0,0,0,images/RRT249610_1.jpg
+TEH255068,https://www.property.co.zw/for-sale/houses-teh255068,2026-11-21,290000.0,houses,4.0,5.0,278.0,,Harare,Borrowdale,,,"Pomona Nyeredzi Ridge .290k.neg,House has
+4 beds, all ensuite
+Open plan, lounge , dinning , kitchen. 
+Kitchen has to stoves , opening for 2 ovens, scullery with",TEH255068_1.jpg|TEH255068_2.jpg|TEH255068_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.577636201962656,1043.1654676258993,1,0,27,0.8,1,0,0,1,0,0,0,images/TEH255068_1.jpg
+THRE248640,https://www.property.co.zw/for-sale/houses-thre248640,2026-11-20,72000.0,houses,2.0,2.0,80.0,1035.0,Ruwa,Ruwa,,,"Charming single-storey home in Elizabeth park Ruwa on a generous 1,035 m² stand — ideal for first-time buyers or a small family. This neat 75 m² house offers 2",THRE248640_1.jpg|THRE248640_2.jpg|THRE248640_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.184421397998193,900.0,1,1,29,1.0,0,0,1,1,0,0,0,images/THRE248640_1.jpg
+KEY254495,https://www.property.co.zw/for-sale/flats-apartments-key254495,2026-11-20,55000.0,flats-apartments,1.0,1.0,50.0,,Harare,Harare City Centre,,,"Positioned in the sought after Avenues area, this ground floor flat presents a genuine opportunity for the discerning buyer  whether stepping onto the property",KEY254495_1.jpg|KEY254495_2.jpg|KEY254495_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.915088464214607,1100.0,1,0,24,1.0,1,0,0,0,0,1,0,images/KEY254495_1.jpg
+RWS203813,https://www.property.co.zw/for-sale/houses-rws203813,2026-11-20,280000.0,houses,4.0,4.0,208.0,,Harare,Athlone,-17.901798,31.074541,"Newly Constructed Residence in Athlone
+
+A modern 4-bedroom home, presenting ample opportunities for customization and comfortable living.
+
+Key Features:
+-",RWS203813_1.jpg|RWS203813_2.jpg|RWS203813_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.542544882151386,1346.1538461538462,1,0,20,1.0,1,0,0,1,0,0,0,images/RWS203813_1.jpg
+RWS258046,https://www.property.co.zw/for-sale/houses-rws258046,2026-11-20,190000.0,houses,4.0,3.0,,,Harare,Sandton Park,-17.731545999999998,30.944512,"JUST LISTED | 4 BED HOUSE | SANDTON PARK | $190,000
+SOLE MANDATE | 1,250m | Cession
+
+Discover the perfect blend of space, comfort and functionality in this",RWS258046_1.jpg|RWS258046_2.jpg|RWS258046_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.154779351142624,,0,0,28,1.3333333333333333,1,0,0,1,0,0,0,images/RWS258046_1.jpg
+DSI259059,https://www.property.co.zw/for-sale/houses-dsi259059,2026-11-20,300000.0,houses,3.0,2.0,400.0,,Harare,Eastlea,-17.820745,31.06656,"Eastlea house for sale .
+A 3 beds nes , dining lounge and fitted kitchen sitting on 1095 sqr metres currently used as offices and workshop.
+Just few meters from",DSI259059_1.jpg|DSI259059_2.jpg|DSI259059_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,12.611537753638338,750.0,1,0,30,1.5,1,0,0,1,0,0,0,images/DSI259059_1.jpg
+HVN258398,https://www.property.co.zw/for-sale/houses-hvn258398,2026-11-20,475000.0,houses,5.0,2.0,400.0,,Harare,Glen Lorne,-17.749995,31.139374,"GLEN LORNE PROPERTY FOR SALE  *US$475,000* 
+An excellent opportunity to own a spacious property in the prestigious Glen Lorne suburb.
+Property Features:
+5",HVN258398_1.jpg|HVN258398_2.jpg|HVN258398_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.071070083016778,1187.5,1,0,23,2.5,1,0,0,1,0,0,0,images/HVN258398_1.jpg
+RWS257300,https://www.property.co.zw/for-sale/houses-rws257300,2026-11-20,180000.0,houses,4.0,3.0,200.0,,Harare,Greendale,-17.887069,31.26018,"GREENDALE | LETOMBO | FAMILY HOME FOR SALE
+
+Asking Price: US$180,000
+
+A compact 4-bedroom home with great potential!
+
+- 4 Bedrooms, 3 Bathrooms
+- Kitchen &",RWS257300_1.jpg|RWS257300_2.jpg|RWS257300_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.100712129872347,900.0,1,0,26,1.3333333333333333,1,0,0,1,0,0,0,images/RWS257300_1.jpg
+HTNP242406,https://www.property.co.zw/for-sale/houses-htnp242406,2026-11-20,250000.0,houses,4.0,4.0,420.0,1160.0,Harare,Hillside,-17.831024,31.080592,"Charming 4-bedroom, 4-bath family home in sought-after Hillside, Harare South — sitting on a generous 1,160 m². This attractive single-level residence is",HTNP242406_1.jpg|HTNP242406_2.jpg|HTNP242406_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.429216196844383,595.2380952380952,1,1,22,1.0,1,0,0,1,0,0,0,images/HTNP242406_1.jpg
+RWS253926,https://www.property.co.zw/for-sale/houses-rws253926,2026-11-20,50000.0,houses,5.0,2.0,200.0,,Harare,Mabvuku,,,Investment opportunity has arisen in Mabvuku New Tafara. This beautiful neat house currently being used as a boarding house.Situated 3km from Women's University.,RWS253926_1.jpg|RWS253926_2.jpg|RWS253926_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.819778284410283,250.0,1,0,23,2.5,1,0,0,1,0,0,0,images/RWS253926_1.jpg
+RWS233079,https://www.property.co.zw/for-sale/houses-rws233079,2026-11-20,700000.0,houses,4.0,3.0,300.0,9185.0,Harare,Greystone Park,-17.860929,31.372383,"FOR SALE – GREYSTONE PARK
+
+Asking Price: USD 700,000
+
+A rare investment opportunity in one of Harare's most prestigious suburbs. Set on an expansive 9,185m²",RWS233079_1.jpg|RWS233079_2.jpg|RWS233079_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.458835614025542,2333.3333333333335,1,1,25,1.3333333333333333,1,0,0,1,0,0,0,images/RWS233079_1.jpg
+VENT255902,https://www.property.co.zw/for-sale/houses-vent255902,2026-11-20,40000.0,houses,5.0,,,,Chitungwiza,Chitungwiza,,,Looking for a spacious family home in Chitungwiza? This 5-bedroom property in Zengeza offers generous accommodation and the essentials for comfortable family,VENT255902_1.jpg|VENT255902_2.jpg|VENT255902_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.596634733096073,,0,0,22,5.0,0,0,1,1,0,0,0,images/VENT255902_1.jpg
+HOS255701,https://www.property.co.zw/for-sale/townhouses-hos255701,2026-11-21,330000.0,townhouses,3.0,,1000.0,,Harare,Newlands,,,"Set within a private, walled and gated development of only four units, this spacious double-storey townhouse offers solid structure, generous accommodation and the",HOS255701_1.jpg|HOS255701_2.jpg|HOS255701_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.706847933442663,330.0,1,0,23,3.0,1,0,0,0,1,0,0,images/HOS255701_1.jpg
+RWS249790,https://www.property.co.zw/for-sale/houses-rws249790,2026-11-20,380000.0,houses,5.0,5.0,600.0,,Harare,Carrick Creagh,,,"Carrick creagh Mansion For Sale Main bedroom boasts a private balcony, walk-in closet, and full ensuite. All 5 bedrooms feature built-ins + ensuites, with 4 on",RWS249790_1.jpg|RWS249790_2.jpg|RWS249790_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,12.84792653170257,633.3333333333334,1,0,26,1.0,1,0,0,1,0,0,0,images/RWS249790_1.jpg
+GDW259576,https://www.property.co.zw/for-sale/houses-gdw259576,2026-11-20,130000.0,houses,4.0,2.0,300.0,,Harare,Madokero,,,Grab this fantastic opportunity to own an incomplete 4-bedroom house in the sought-after location of Madokero. Featuring a spacious main bedroom with an en-suite,GDW259576_1.jpg|GDW259576_2.jpg|GDW259576_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.77528972943772,433.3333333333333,1,0,24,2.0,1,0,0,1,0,0,0,images/GDW259576_1.jpg
+AKP249202,https://www.property.co.zw/for-sale/houses-akp249202,2026-11-20,800000.0,houses,4.0,2.0,1000.0,8094.0,Harare,Greystone Park,-17.73676,31.110760000000003,"- Size: 2 Acres (8,094sqm)
+ - Title Deeds Available
+ - Existing 4-bedroomed house
+ - Municipal water supply
+ - Borehole
+ - Electricity connected",AKP249202_1.jpg|AKP249202_2.jpg|AKP249202_3.jpg,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.592367006650065,800.0,1,1,22,2.0,1,0,0,1,0,0,0,images/AKP249202_1.jpg
+DTP144972,https://www.property.co.zw/for-sale/townhouses-dtp144972,2026-11-21,180000.0,townhouses,18.0,6.0,600.0,,Ruwa,Ruwa,,,"Investors Delight!!!
+6 Cluster Units , each 3 bedroomed, open plan lounge, dining, semi fitted kitchen, communal prolific borehole and water tank sitting on",DTP144972_1.jpg|DTP144972_2.jpg|DTP144972_3.jpg,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.100712129872347,300.0,1,0,24,3.0,0,0,1,0,1,0,0,images/DTP144972_1.jpg
+TPR258344,https://www.property.co.zw/for-sale/houses-tpr258344,2026-11-21,60000.0,houses,5.0,2.0,140.0,326.0,Harare,Glaudina,-17.81137,30.903024,"Spacious 5-bedroom, 2-bathroom house for sale in Glaudina, Harare West — a superb blank-canvas opportunity on a 326 m² stand with a 140 m² building footprint.",TPR258344_1.jpg|TPR258344_2.jpg|TPR258344_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.002099841204238,428.57142857142856,1,1,26,2.5,1,0,0,1,0,0,0,images/TPR258344_1.jpg
+PGP259097,https://www.property.co.zw/for-sale/houses-pgp259097,2026-11-20,110000.0,houses,3.0,1.0,,,Bulawayo,Famona,,,"Situated in a very good location in Famona, just next to Zonke Izizwe Shopping Centre, this property offers convenience and great potential.
+
+The house comprises",PGP259097_1.jpg|PGP259097_2.jpg|PGP259097_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.608235644774552,,0,0,25,3.0,0,1,0,1,0,0,0,images/PGP259097_1.jpg
+PGP259279,https://www.property.co.zw/for-sale/houses-pgp259279,2026-11-20,240000.0,houses,4.0,2.0,200.0,1001.0,Harare,Bluff Hill,,,For Sale is a 4 bedroom recently renovated house in Bluffhill close to Nemakonde Way  (former Lomagundi) and Harare Drive. The property sits on 1001 sqm in a quiet,PGP259279_1.jpg|PGP259279_2.jpg|PGP259279_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.388394202324129,1200.0,1,1,29,2.0,1,0,0,1,0,0,0,images/PGP259279_1.jpg
+PGP259322,https://www.property.co.zw/for-sale/houses-pgp259322,2026-11-20,50000.0,houses,4.0,1.0,140.0,321.0,Harare,Kambuzuma,,,"On offer for sale in Kambuzuma Section 3, is a 4 bedroomed house with lounge, kitchen and single bathroom sitting on a 321sqm corner stand. The property has",PGP259322_1.jpg|PGP259322_2.jpg|PGP259322_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,10.819778284410283,357.14285714285717,1,1,28,4.0,1,0,0,1,0,0,0,images/PGP259322_1.jpg
+FPC252531,https://www.property.co.zw/for-sale/houses-fpc252531,2026-11-20,630000.0,houses,5.0,4.0,500.0,,Harare,Hogerty Hill,-17.692428,31.119955,"HOGERTY HILL |LUXURY PRIVATE ESTATE
+ 
+  Hogerty Hill, Harare
+ 
+ An extraordinary expression of architectural excellence, this distinguished private estate is",FPC252531_1.jpg|FPC252531_2.jpg|FPC252531_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.353475098367715,1260.0,1,0,19,1.25,1,0,0,1,0,0,0,images/FPC252531_1.jpg
+PGP252423,https://www.property.co.zw/for-sale/houses-pgp252423,2026-11-20,115000.0,houses,3.0,1.0,4265.0,4265.0,Bulawayo,Matsheumhlope,,,"Looking for space and potential? This property gives you the perfect canvas to create something truly special with 4,265 square metres of land.
+
+3-bedroom",PGP252423_1.jpg|PGP252423_2.jpg|PGP252423_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.652687407345388,26.963657678780773,1,1,24,3.0,0,1,0,1,0,0,0,images/PGP252423_1.jpg
+GAT256179,https://www.property.co.zw/for-sale/townhouses-gat256179,2026-11-21,2000000.0,townhouses,6.0,6.0,1000.0,,Harare,Helensvale,,,"DEVELOPMENT BREAKDOWN
+CLUSTER 1 – COMPLETED & READY FOR OCCUPATION
+
+-Double-storey, 6-bedroom home
+-All Bedrooms ensuite
+-Downstairs: 2 bedrooms + combined",GAT256179_1.jpg|GAT256179_2.jpg|GAT256179_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14.508657738524219,2000.0,1,0,21,1.0,1,0,0,0,1,0,0,images/GAT256179_1.jpg
+GAT253708,https://www.property.co.zw/for-sale/houses-gat253708,2026-11-20,115000.0,houses,4.0,,150.0,,Harare,Mainway Meadows,-17.895682,31.054349,"A family house for sale with 4 bedrooms, main bedroom with ensuite,  combined lounge and dining, kitchen, separate toilet and bath, double lock up garage,",GAT253708_1.jpg|GAT253708_2.jpg|GAT253708_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,11.652687407345388,766.6666666666666,1,0,25,4.0,1,0,0,1,0,0,0,images/GAT253708_1.jpg
+OAS259832,https://www.property.co.zw/for-sale/townhouses-oas259832,2026-11-21,430000.0,townhouses,4.0,5.0,500.0,,Harare,Belgravia,,,"Oasis Realty is delighted to present this beautiful double-storey townhouse, strategically located close to Belgravia shops in the prestigious suburb of Alexandra",OAS259832_1.jpg|OAS259832_2.jpg|OAS259832_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.971540487669746,860.0,1,0,22,0.8,1,0,0,0,1,0,0,images/OAS259832_1.jpg
+JSPP259662,https://www.property.co.zw/for-sale/houses-jspp259662,2026-11-20,400000.0,houses,4.0,3.0,1000.0,,Harare,Greendale North,,,"Greendale North, 
+
+KEY FEATURES
+Double storey oldie house
+-4 spacious beds
+-master bedroom on 1st floor with main ensuit
+-spacious fitted kitchen
+-separate",JSPP259662_1.jpg|JSPP259662_2.jpg|JSPP259662_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.89921982609012,400.0,1,0,23,1.3333333333333333,1,0,0,1,0,0,0,images/JSPP259662_1.jpg
+GAT255677,https://www.property.co.zw/for-sale/houses-gat255677,2026-11-20,825000.0,houses,4.0,2.0,500.0,8094.0,Harare,Greystone Park,-17.743299,31.114806,"This spacious 4-bedroom home sits on a generous 8094sqm stand, offering privacy, fresh air, and plenty of room to grow. The property is conveniently located just a",GAT255677_1.jpg|GAT255677_2.jpg|GAT255677_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.623138665316818,1650.0,1,1,27,2.0,1,0,0,1,0,0,0,images/GAT255677_1.jpg
+SEF254859,https://www.property.co.zw/for-sale/flats-apartments-sef254859,2026-11-20,170000.0,flats-apartments,2.0,2.0,150.0,,Harare,Vainona,-17.760645,31.07074,"Modern 2-Bedroom Home In A Secure Gated Community
+This brand new 2-bedroom home is situated in a secure, gated community comprising multiple units, offering a",SEF254859_1.jpg|SEF254859_2.jpg|SEF254859_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.043553716032399,1133.3333333333333,1,0,25,1.0,1,0,0,0,0,1,0,images/SEF254859_1.jpg
+HVN258598,https://www.property.co.zw/for-sale/houses-hvn258598,2026-11-20,250000.0,houses,3.0,2.0,500.0,4990.0,Harare,Chadcombe,-17.860293,31.098672,"Chadcombe gem — spacious single-storey family home on a generous 4,990 m² stand, ideal for buyers seeking space and character in Harare South. This well-maintained",HVN258598_1.jpg|HVN258598_2.jpg|HVN258598_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.429216196844383,500.0,1,1,25,1.5,1,0,0,1,0,0,0,images/HVN258598_1.jpg
+PGP258378,https://www.property.co.zw/for-sale/houses-pgp258378,2026-11-20,280000.0,houses,6.0,7.0,250.0,,Victoria Falls,Victoria Falls,,,"Charming 6-Bedroom Family Home & Established Airbnb Investment Opportunity – Victoria Falls
+Nestled in a peaceful and sought-after location just 5 minutes from",PGP258378_1.jpg|PGP258378_2.jpg|PGP258378_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.542544882151386,1120.0,1,0,23,0.8571428571428571,0,0,1,1,0,0,0,images/PGP258378_1.jpg
+JSPP258784,https://www.property.co.zw/for-sale/garden-flats-jspp258784,2026-11-20,325000.0,garden-flats,6.0,4.0,800.0,,Harare,Emerald Hill,,,"Spacious two apartment unit with each apartment consisting of 3 bedrooms, 2 bathrooms in Emerald Hill, Harare West — a solid two-storey residence on a generous",JSPP258784_1.jpg|JSPP258784_2.jpg|JSPP258784_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.691580461311874,406.25,1,0,26,1.5,1,0,0,0,0,0,1,images/JSPP258784_1.jpg
+SMY193156,https://www.property.co.zw/for-sale/flats-apartments-smy193156,2026-11-20,85000.0,flats-apartments,3.0,1.0,420.0,,Ruwa,Ruwa,,,"Welcome to our exclusive 5-unit cluster development in the tranquil neighborhood of Ruwa. These modern, spacious homes offer a harmonious blend of elegance and",SMY193156_1.jpg|SMY193156_2.jpg|SMY193156_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.350406535472453,202.38095238095238,1,0,24,3.0,0,0,1,0,0,1,0,images/SMY193156_1.jpg
+SYR248669,https://www.property.co.zw/for-sale/houses-syr248669,2026-11-20,180000.0,houses,3.0,3.0,340.0,,Harare,Arlington,-17.904091,31.075596,"For Sale
+Arlington Estate House 
+USD $180k
+An exciting opportunity to own a home in the prestigious Arlington Estate, a premium gated community offering a",SYR248669_1.jpg|SYR248669_2.jpg|SYR248669_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.100712129872347,529.4117647058823,1,0,25,1.0,1,0,0,1,0,0,0,images/SYR248669_1.jpg
+PGP257085,https://www.property.co.zw/for-sale/houses-pgp257085,2026-11-20,180000.0,houses,3.0,3.0,,,Bulawayo,Hillside,,,"This property is situated in a prime location in Hillside, offering comfortable living spaces and a practical layout. The house features a lounge with a",PGP257085_1.jpg|PGP257085_2.jpg|PGP257085_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.100712129872347,,0,0,25,1.0,0,1,0,1,0,0,0,images/PGP257085_1.jpg
+JPC227221,https://www.property.co.zw/for-sale/houses-jpc227221,2026-11-20,90000.0,houses,4.0,2.0,,,Binga,Binga,-17.605848,27.341035,"Presenting a great opportunity to own a holiday investment property. Lake views double storey 4 bedrooms 2 bathrooms, fitted kitchen, spacious lounge with double",JPC227221_1.jpg|JPC227221_2.jpg|JPC227221_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.407564949312402,,0,0,24,2.0,0,0,1,1,0,0,0,images/JPC227221_1.jpg
+PLZP216659,https://www.property.co.zw/for-sale/townhouses-plzp216659,2026-11-21,220000.0,townhouses,4.0,4.0,300.0,,Harare,Marlborough,-17.753403,31.003549,"Nestled in the heart of Marlborough, Farai Apartments offers the ultimate in luxury living, convenience, and security. This exclusive complex is designed for those",PLZP216659_1.jpg|PLZP216659_2.jpg|PLZP216659_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.301382825334498,733.3333333333334,1,0,24,1.0,1,0,0,0,1,0,0,images/PLZP216659_1.jpg
+KFK253995,https://www.property.co.zw/for-sale/houses-kfk253995,2026-11-20,130000.0,houses,3.0,2.0,100.0,1000.0,Harare,Haydon Park,,,"Modern, secure family home in Haydon Park, Harare West — 3 bedrooms, 2 bathrooms on a generous 1,000 m² stand with a 100 m² footprint. The property is finished to",KFK253995_1.jpg|KFK253995_2.jpg|KFK253995_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.77528972943772,1300.0,1,1,30,1.5,1,0,0,1,0,0,0,images/KFK253995_1.jpg
+THRE258538,https://www.property.co.zw/for-sale/flats-apartments-thre258538,2026-11-20,30000.0,flats-apartments,2.0,1.0,100.0,,Harare,Mufakose,,,"SALE: 2-BEDROOM GROUND-FLOOR FLAT! ??
+? COMFORT • CONVENIENCE • GREAT INVESTMENT OPPORTUNITY!
+Looking for a comfortable and conveniently located home? This",THRE258538_1.jpg|THRE258538_2.jpg|THRE258538_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.308952660644293,300.0,1,0,22,2.0,1,0,0,0,0,1,0,images/THRE258538_1.jpg
+HLX259339,https://www.property.co.zw/for-sale/houses-hlx259339,2026-11-20,280000.0,houses,4.0,4.0,300.0,600.0,Harare,Arlington,,,"Set on a 600 m² stand in a secure gated community, this solid, newly built home offers four bedrooms, three with en-suite bathrooms. The home features built-in",HLX259339_1.jpg|HLX259339_2.jpg|HLX259339_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.542544882151386,933.3333333333334,1,1,27,1.0,1,0,0,1,0,0,0,images/HLX259339_1.jpg
+KNP257853,https://www.property.co.zw/for-sale/houses-knp257853,2026-11-20,660000.0,houses,3.0,2.0,400.0,4550.0,Harare,Avondale - The Ridge,-17.798397,31.021589,"Kennan Properties is proud to present this gem in one of the most sought-after parts of Avondale West, just beyond The Ridge. Set on a generous 4,550 sqm, this",KNP257853_1.jpg|KNP257853_2.jpg|KNP257853_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.399995114002609,1650.0,1,1,29,1.5,1,0,0,1,0,0,0,images/KNP257853_1.jpg
+PGP239634,https://www.property.co.zw/for-sale/flats-apartments-pgp239634,2026-11-20,125000.0,flats-apartments,3.0,2.0,400.0,,Harare,Bluff Hill,,,"This 3-bedroom cluster unit is at shell stage, ready for final finishes. Two bedrooms have private ensuite bathrooms. The open-plan living area is designed for",PGP239634_1.jpg|PGP239634_2.jpg|PGP239634_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.736069016284437,312.5,1,0,25,1.5,1,0,0,0,0,1,0,images/PGP239634_1.jpg
+PGP230133,https://www.property.co.zw/for-sale/houses-pgp230133,2026-11-20,1400000.0,houses,5.0,5.0,650.0,,Harare,Borrowdale Brooke,,,"This  stunning modern home offers the ultimate living experience in the prestigious Brooke Golf Estate. With its sleek design and top-notch amenities , its perfect",PGP230133_1.jpg|PGP230133_2.jpg|PGP230133_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14.151982794585487,2153.846153846154,1,0,25,1.0,1,0,0,1,0,0,0,images/PGP230133_1.jpg
+THRE259157,https://www.property.co.zw/for-sale/houses-thre259157,2026-11-21,550000.0,houses,6.0,2.0,400.0,2000.0,Harare,Chisipite,,,"Stately two-storey family home in Chisipite, Harare North — a rare 2,000 m² stand with a generous 400 m² of living space. This spacious 6-bedroom, 2-bath residence",THRE259157_1.jpg|THRE259157_2.jpg|THRE259157_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.217673557208654,1375.0,1,1,27,3.0,1,0,0,1,0,0,0,images/THRE259157_1.jpg
+LEG259749,https://www.property.co.zw/for-sale/houses-leg259749,2026-11-20,135000.0,houses,4.0,3.0,400.0,600.0,Harare,Mainway Meadows,-17.903233,31.047348,"Stunning 4-bedroom, 3-bath family home in Mainway Meadows, Harare South — set on a 600 m² stand with a spacious 400 m² built area. As seen in the photos, the",LEG259749_1.jpg|LEG259749_2.jpg|LEG259749_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.813030057420567,337.5,1,1,30,1.3333333333333333,1,0,0,1,0,0,0,images/LEG259749_1.jpg
+XDS258892,https://www.property.co.zw/for-sale/houses-xds258892,2026-11-21,75000.0,houses,3.0,2.0,150.0,,Harare,Budiriro,,,"Budiriro Cabs House For Sale – US$75,000.00
+3 Bedrooms, main ensuite | Built-in Cupboards
+Modern Fitted Kitchen | Open-Plan Dining & Lounge
+Walled + Lockable",XDS258892_1.jpg|XDS258892_2.jpg|XDS258892_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.225243392518447,500.0,1,0,25,1.5,1,0,0,1,0,0,0,images/XDS258892_1.jpg
+WDB257939,https://www.property.co.zw/for-sale/garden-flats-wdb257939,2026-11-20,148000.0,garden-flats,3.0,3.0,180.0,,Harare,Westgate,,,"?? FOR SALE | MODERN 3-BEDROOM HOME WITH SOLAR BACKUP
+
+Discover comfortable, modern living in this beautifully appointed 3-bedroom home, designed for convenience",WDB257939_1.jpg|WDB257939_2.jpg|WDB257939_3.jpg,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.904967552746252,822.2222222222222,1,0,23,1.0,1,0,0,0,0,0,1,images/WDB257939_1.jpg
+OAS256091,https://www.property.co.zw/for-sale/houses-oas256091,2026-11-20,150000.0,houses,4.0,2.0,300.0,2100.0,Harare,Waterfalls,-17.919963,31.004834,"Oasis Realty is pleased to offer this spacious four-bedroom family home for sale in Uplands, Waterfalls, situated on a generous 2,100 sqm stand.
+
+The property",OAS256091_1.jpg|OAS256091_2.jpg|OAS256091_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.918390573078392,500.0,1,1,25,2.0,1,0,0,1,0,0,0,images/OAS256091_1.jpg
+LEG252801,https://www.property.co.zw/for-sale/houses-leg252801,2026-11-20,400000.0,houses,5.0,4.0,400.0,1800.0,Harare,Mount Pleasant Heights,-17.722042,31.044004,"This exceptional executive residence in Mount Pleasant Heights offers the perfect combination of luxury, space, and modern family living. Set on a generous 1,800m²",LEG252801_1.jpg|LEG252801_2.jpg|LEG252801_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.89921982609012,1000.0,1,1,24,1.25,1,0,0,1,0,0,0,images/LEG252801_1.jpg
+CAMI257594,https://www.property.co.zw/for-sale/houses-cami257594,2026-11-20,175000.0,houses,4.0,4.0,385.0,500.0,Harare,Arlington,,,"Rare opportunity in Arlington, Harare South — a substantial double-storey house shell on a 500 m² stand with 385 m² planned building area. The photos show a robust",CAMI257594_1.jpg|CAMI257594_2.jpg|CAMI257594_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.072541252905651,454.54545454545456,1,1,28,1.0,1,0,0,1,0,0,0,images/CAMI257594_1.jpg
+RWS171494,https://www.property.co.zw/for-sale/houses-rws171494,2026-11-20,376000.0,houses,4.0,3.0,450.0,,Harare,Quinnington,-17.727,31.128,"Windmill Lane is a charming family home that is now part of a secure complex consisting of 15 new cluster homes. Situated on a spacious half-acre plot, this",RWS171494_1.jpg|RWS171494_2.jpg|RWS171494_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.837344422372032,835.5555555555555,1,0,28,1.3333333333333333,1,0,0,1,0,0,0,images/RWS171494_1.jpg
+SYR259247,https://www.property.co.zw/for-sale/houses-syr259247,2026-11-20,350000.0,houses,4.0,2.0,2142.0,2142.0,Harare,Marlborough,,,"Marlborough.  4-bedroom house
+Fitted kitchen
+Dining room
+Spacious lounge
+Double garage
+Solar system
+Borehole
+1-bedroom staff quarters. All on 2142sqm.",SYR259247_1.jpg|SYR259247_2.jpg|SYR259247_3.jpg,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.765688433465597,163.3986928104575,1,1,20,2.0,1,0,0,1,0,0,0,images/SYR259247_1.jpg
+HFP253055,https://www.property.co.zw/for-sale/houses-hfp253055,2026-11-20,55000.0,houses,4.0,2.0,200.0,500.0,Damofalls,Damofalls,,,"?? DAMOFALLS – SEBASTOPOL PARK | INCOMPLETE 4-BEDROOM HOUSE FOR SALE
+
+An excellent opportunity to complete your dream home. Situated on a 500sqm stand under",HFP253055_1.jpg|HFP253055_2.jpg|HFP253055_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.915088464214607,275.0,1,1,25,2.0,0,0,1,1,0,0,0,images/HFP253055_1.jpg
+PGP256134,https://www.property.co.zw/for-sale/houses-pgp256134,2026-11-20,263000.0,houses,3.0,,,,Bulawayo,Hillside,,,"Not far from the main Hillside Road, this 3-bedroom property with a separate lounge and kitchen is for the buyer who can see beyond the current look. Its not a",PGP256134_1.jpg|PGP256134_2.jpg|PGP256134_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.479909311159902,,0,0,30,3.0,0,1,0,1,0,0,0,images/PGP256134_1.jpg
+LVIN259462,https://www.property.co.zw/for-sale/garden-flats-lvin259462,2026-11-20,180000.0,garden-flats,3.0,2.0,200.0,,Harare,Strathaven,-17.793305,31.019835,"Modern 3-Bedroom Apartments at The Glory Apartments, Strathaven
+
+Secure a brand-new, modern 3-bedroom first-floor apartment in a fully gated Strathaven complex",LVIN259462_1.jpg|LVIN259462_2.jpg|LVIN259462_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.100712129872347,900.0,1,0,21,1.5,1,0,0,0,0,0,1,images/LVIN259462_1.jpg
+CREZ258642,https://www.property.co.zw/for-sale/houses-crez258642,2026-11-20,165000.0,houses,3.0,2.0,120.0,,Harare,Sunridge,,,"Sunridge 165k
+Full of potential and new on the market is this solid house comprising 3 bedrooms, main with ensuite bathroom, all bedrooms with bics, spacious",CREZ258642_1.jpg|CREZ258642_2.jpg|CREZ258642_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.013700752882718,1375.0,1,0,26,1.5,1,0,0,1,0,0,0,images/CREZ258642_1.jpg
+SYR252155,https://www.property.co.zw/for-sale/houses-syr252155,2026-11-20,580000.0,houses,4.0,4.0,2010.0,2010.0,Harare,Quinnington,-17.726648,31.128593,"??BORROWDALE, QUINNINGTON HOUSE FOR SALE??
+
+??Asking Price: USD 580,000
+??Land Size: 2010sqm
+??Paperwork Status: Title deeds available 
+
+??Nestled in the",SYR252155_1.jpg|SYR252155_2.jpg|SYR252155_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.270783382522602,288.55721393034827,1,1,20,1.0,1,0,0,1,0,0,0,images/SYR252155_1.jpg
+P24245125,https://www.property.co.zw/for-sale/flats-apartments-p24245125,2026-11-20,95000.0,flats-apartments,2.0,1.0,200.0,,Harare,Avenues,,,"UPPER AVENUES $95k
+
+Located in a quite ,secure area in the esteemed Upper Avenues of Harare
+Very neat, well maintained block.
+Spacious entrance hall,can be",P24245125_1.jpg|P24245125_2.jpg|P24245125_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.461632170582678,475.0,1,0,25,2.0,1,0,0,0,0,1,0,images/P24245125_1.jpg
+RWS256750,https://www.property.co.zw/for-sale/houses-rws256750,2026-11-20,80000.0,houses,2.0,1.0,120.0,,Harare,Lochinvar,,,"Charming 2-bedroom, 1-bathroom house for sale in sought-after Lochinvar, Harare South — perfect for a first-time buyer or smart investor. Set on a generous 1,300",RWS256750_1.jpg|RWS256750_2.jpg|RWS256750_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.289781913656018,666.6666666666666,1,0,25,2.0,1,0,0,1,0,0,0,images/RWS256750_1.jpg
+XDS254715,https://www.property.co.zw/for-sale/garden-flats-xds254715,2026-11-20,240000.0,garden-flats,4.0,2.0,200.0,,Harare,Monavale,,,"DUPLEX FLAT FOR SALE IN MONAVALE | $240,000.00 
+
+A newly built 4-bedroom duplex flat is available for sale in Monavale.
+
+The property features:
+- 4 spacious",XDS254715_1.jpg|XDS254715_2.jpg|XDS254715_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.388394202324129,1200.0,1,0,26,2.0,1,0,0,0,0,0,1,images/XDS254715_1.jpg
+BRE196324,https://www.property.co.zw/for-sale/houses-bre196324,2026-11-20,115000.0,houses,3.0,1.0,,,Harare,Haig Park,,,"This 3 beds house priced to go in a quiet part of Haig Park in Mabelreign ,it offers a lounge,dining,kitchen ,separate bathroom and toilet, disused swimming pool,",BRE196324_1.jpg|BRE196324_2.jpg|BRE196324_3.jpg,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.652687407345388,,0,0,27,3.0,1,0,0,1,0,0,0,images/BRE196324_1.jpg
+RPR257803,https://www.property.co.zw/for-sale/flats-apartments-rpr257803,2026-11-20,245000.0,flats-apartments,3.0,2.0,110.0,110.0,Harare,Glen Lorne,,,"ACCEPTING NOSTRO TRANSFER/ MORTGAGE. 
+
+Investment opportunity in Glen Lorne — three-bedroom, two-bath apartment shell (110 m²) set in an under-construction",RPR257803_1.jpg|RPR257803_2.jpg|RPR257803_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.409013489526863,2227.2727272727275,1,1,20,1.5,1,0,0,0,0,1,0,images/RPR257803_1.jpg
+BLS248898,https://www.property.co.zw/for-sale/houses-bls248898,2026-11-20,160000.0,houses,4.0,1.0,300.0,2345.0,Harare,Sunway City,-17.853587,31.169971,"Immaculate family home on a generous 2,345 m² stand in Sunway City, Harare East — 300 m² of living space designed for comfort and potential. The property sits on a",BLS248898_1.jpg|BLS248898_2.jpg|BLS248898_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.982929094215963,533.3333333333334,1,1,30,4.0,1,0,0,1,0,0,0,images/BLS248898_1.jpg
+CAC248710,https://www.property.co.zw/for-sale/houses-cac248710,2026-11-20,670000.0,houses,6.0,4.0,500.0,,Harare,Glen Lorne,,,"A beautiful double storey home, in a refreshing environment, with breathtaking views, in the leafy Glen Lorne suburb, coming with a wooping 6 bedrooms, 2 ensuites,",CAC248710_1.jpg|CAC248710_2.jpg|CAC248710_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.415032991367148,1340.0,1,0,26,1.5,1,0,0,1,0,0,0,images/CAC248710_1.jpg
+GAT244980,https://www.property.co.zw/for-sale/houses-gat244980,2026-11-20,1100000.0,houses,6.0,,600.0,1754.0,Harare,Ballantyne Park,-17.772893,31.041373,"Set on a generous 1,754 square metres in the heart of Mount Pleasant, this six bedroom contemporary home blends space, privacy and modern luxury. Think double",GAT244980_1.jpg|GAT244980_2.jpg|GAT244980_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.9108207377686,1833.3333333333333,1,1,26,6.0,1,0,0,1,0,0,0,images/GAT244980_1.jpg
+LEG253847,https://www.property.co.zw/for-sale/houses-leg253847,2026-11-20,52000.0,houses,4.0,2.0,180.0,300.0,Harare,Granary Park,-17.84154,30.887188,"Beautifully presented 4-bedroom, 2-bathroom family home in Granary Park, Harare High Density. Set on a tidy 300 m² stand with 180 m² of living space, this bright",LEG253847_1.jpg|LEG253847_2.jpg|LEG253847_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.858998997563564,288.8888888888889,1,1,27,2.0,1,0,0,1,0,0,0,images/LEG253847_1.jpg
+RED241984,https://www.property.co.zw/for-sale/houses-red241984,2026-11-20,200000.0,houses,3.0,1.0,,4230.0,Bulawayo,Burnside,-20.207884,28.604651,"Set on a generous 4,230 square metre stand in a well-established suburb of Bulawayo, this versatile property offers space, flexibility, and strong future",RED241984_1.jpg|RED241984_2.jpg|RED241984_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.206072645530174,,0,1,23,3.0,0,1,0,1,0,0,0,images/RED241984_1.jpg
+PGP253965,https://www.property.co.zw/for-sale/houses-pgp253965,2026-11-20,450000.0,houses,7.0,6.0,,,Bulawayo,Matsheumhlope,-20.19278,28.650592,"Set on an expansive 5,294-square-metre estate in the sought-after neighbourhood of Matsheumhlope, this modern residence combines vast scale, sophisticated design,",PGP253965_1.jpg|PGP253965_2.jpg|PGP253965_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.017002861746503,,0,0,20,1.1666666666666667,0,1,0,1,0,0,0,images/PGP253965_1.jpg
+SEF248581,https://www.property.co.zw/for-sale/houses-sef248581,2026-11-20,700000.0,houses,4.0,3.0,50.0,,Harare,Rolf Valley,-17.762399,31.116585,"Seeff is proud to present a prime investment opportunity in the heart of Rolf Valley’s exclusive Golden Circle. 
+
+Located just a short walk from St. John’s",SEF248581_1.jpg|SEF248581_2.jpg|SEF248581_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.458835614025542,14000.0,1,0,26,1.3333333333333333,1,0,0,1,0,0,0,images/SEF248581_1.jpg
+SMY255084,https://www.property.co.zw/for-sale/houses-smy255084,2026-11-20,26500.0,houses,3.0,1.0,109.0,336.0,Beatrice,Beatrice,,,"An excellent opportunity to own and complete your dream home in a growing residential area of Beatrice. Situated on a 336 square metre stand, this incomplete",SMY255084_1.jpg|SMY255084_2.jpg|SMY255084_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.184900011974314,243.11926605504587,1,1,26,3.0,0,0,1,1,0,0,0,images/SMY255084_1.jpg
+MRNP258012,https://www.property.co.zw/for-sale/houses-mrnp258012,2026-11-20,295000.0,houses,6.0,2.0,200.0,,Harare,Pomona,,,"*6 BEDROOM HOUSE FOR SALE — POMONA, BORROWDDALE*
+
+Located in the highly *sought-after neighbourhood of Pomona, Borrowdale*, one of Harare's most prestigious",MRNP258012_1.jpg|MRNP258012_2.jpg|MRNP258012_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.594730635321957,1475.0,1,0,22,3.0,1,0,0,1,0,0,0,images/MRNP258012_1.jpg
+SMY258917,https://www.property.co.zw/for-sale/houses-smy258917,2026-11-20,85000.0,houses,4.0,2.0,900.0,,Harare,Zimre Park,-17.868437,31.202056,"OLD ZIMRE PARK - Corner stand .  Walled 2 sides.  With a temporary cottage comprising of 3 bedrooms, lounge and a kitchen.  Electricity connected,
+
+With a box",SMY258917_1.jpg|SMY258917_2.jpg|SMY258917_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,11.350406535472453,94.44444444444444,1,0,27,2.0,1,0,0,1,0,0,0,images/SMY258917_1.jpg
+LEG253153,https://www.property.co.zw/for-sale/houses-leg253153,2026-11-20,12000.0,houses,2.0,,80.0,300.0,Harare,Granary Park,-17.838049,30.872803,"Charming and practical 2-bedroom home on a generous 300 m² stand in Granary Park, Harare High Density — ideal for first-time buyers or investors. The compact 80 m²",LEG253153_1.jpg|LEG253153_2.jpg|LEG253153_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,9.392661928770137,150.0,1,1,28,2.0,1,0,0,1,0,0,0,images/LEG253153_1.jpg
+PSP248419,https://www.property.co.zw/for-sale/houses-psp248419,2026-11-20,890000.0,houses,5.0,5.0,300.0,3665.0,Harare,Pomona,-17.766307,31.070388,"Set on approximately 3,665sqm in a sought-after Borrowdale location, off Edinburgh and Armadale Road, this well-built double-storey residence offers generous",PSP248419_1.jpg|PSP248419_2.jpg|PSP248419_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.698976741708323,2966.6666666666665,1,1,20,1.0,1,0,0,1,0,0,0,images/PSP248419_1.jpg
+RRT241795,https://www.property.co.zw/for-sale/houses-rrt241795,2026-11-20,130000.0,houses,2.0,,80.0,,Harare,Pomona,-17.726556,31.111546,"Discover the charm of this delightful 2-bedroom cottage nestled in Pomona City, Harare. The property greets you with a modern entry sign that reflects its",RRT241795_1.jpg|RRT241795_2.jpg|RRT241795_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,11.77528972943772,1625.0,1,0,25,2.0,1,0,0,1,0,0,0,images/RRT241795_1.jpg
+LEG259507,https://www.property.co.zw/for-sale/houses-leg259507,2026-11-20,75000.0,houses,5.0,5.0,400.0,1200.0,Harare,Charlotte Brooke,-17.657627,31.196916,"Spacious double-storey family home on a generous 1,200 m² stand in sought-after Charlotte Brooke, Harare North. This solid 400 m² brick residence (as shown in the",LEG259507_1.jpg|LEG259507_2.jpg|LEG259507_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.225243392518447,187.5,1,1,26,1.0,1,0,0,1,0,0,0,images/LEG259507_1.jpg
+RWS249238,https://www.property.co.zw/for-sale/townhouses-rws249238,2026-11-21,210000.0,townhouses,3.0,2.0,160.0,250.0,Harare,Arlington,-17.892805,31.084964,"Contemporary 3-bedroom, 2-bath townhouse in a secure Arlington, Harare South complex — perfect for families or investors. This single-level home sits on 250 m²",RWS249238_1.jpg|RWS249238_2.jpg|RWS249238_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.254862809699606,1312.5,1,1,24,1.5,1,0,0,0,1,0,0,images/RWS249238_1.jpg
+SYR226278,https://www.property.co.zw/for-sale/houses-syr226278,2026-11-20,410000.0,houses,5.0,3.0,3042.0,3042.0,Harare,Gletwin Park,-17.765651,31.160543,"Gletwin House is a stunning property located on a spacious 3042 square meter plot of well-landscaped land. The house features a total of five bedrooms, three of",SYR226278_1.jpg|SYR226278_2.jpg|SYR226278_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.92391243868049,134.77975016436554,1,1,27,1.6666666666666667,1,0,0,1,0,0,0,images/SYR226278_1.jpg
+PGP258104,https://www.property.co.zw/for-sale/houses-pgp258104,2026-11-20,125000.0,houses,3.0,2.0,,,Bulawayo,Kumalo,,,This immediate occupation house in Kumalo North presents a good opportunity for first-time homeowners looking to own their first property and make it their,PGP258104_1.jpg|PGP258104_2.jpg|PGP258104_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.736069016284437,,0,0,24,1.5,0,1,0,1,0,0,0,images/PGP258104_1.jpg
+GNRE239847,https://www.property.co.zw/for-sale/townhouses-gnre239847,2026-11-21,230000.0,townhouses,3.0,2.0,168.0,,Harare,Pomona,,,"Campbell Place – Contemporary Semi-Detached Townhouse | Near Sam Levy’s Village
+
+An exceptional opportunity to own a modern semi-detached townhouse in the highly",GNRE239847_1.jpg|GNRE239847_2.jpg|GNRE239847_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.345834587905333,1369.047619047619,1,0,23,1.5,1,0,0,0,1,0,0,images/GNRE239847_1.jpg
+SEF258542,https://www.property.co.zw/for-sale/houses-sef258542,2026-11-20,350000.0,houses,4.0,2.0,550.0,2000.0,Harare,Greendale,-17.83588,31.130169,"Charming single-level family home in Greendale, Harare East — spacious and secure with a generous 2,000 m² stand and approximately 550 m² of living space. This",SEF258542_1.jpg|SEF258542_2.jpg|SEF258542_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.765688433465597,636.3636363636364,1,1,26,2.0,1,0,0,1,0,0,0,images/SEF258542_1.jpg
+GBR222972,https://www.property.co.zw/for-sale/houses-gbr222972,2026-11-20,52000.0,houses,3.0,1.0,,,Kariba,Kariba,,,"Kariba Heights. 
+ Located in the Hill Top Residential area of Kariba Heights close to Kariba Observation Point. Comprises three bedrooms, lounge, dining, with a",GBR222972_1.jpg|GBR222972_2.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,10.858998997563564,,0,0,24,3.0,0,0,1,1,0,0,0,images/GBR222972_1.jpg
+BTP254427,https://www.property.co.zw/for-sale/houses-btp254427,2026-11-20,130000.0,houses,4.0,2.0,,1300.0,Bulawayo,Highmount,-20.110952,28.588437,"Spacious 4-bedroom, 2-bath family home on a 1,300 m² stand in Highmount, Bulawayo North — ideal for growing families or investors. The property is shown in the",BTP254427_1.jpg|BTP254427_2.jpg|BTP254427_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.77528972943772,,0,1,27,2.0,0,1,0,1,0,0,0,images/BTP254427_1.jpg
+BNJR244701,https://www.property.co.zw/for-sale/houses-bnjr244701,2026-11-20,200000.0,houses,4.0,,300.0,,Masvingo,Masvingo,,,"Set in a quiet and peaceful area close to Lake Mutirikwi, this property is perfect for anyone looking to get away from the busy city and enjoy a bit of nature.",BNJR244701_1.jpg|BNJR244701_2.jpg|BNJR244701_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.206072645530174,666.6666666666666,1,0,31,4.0,0,0,1,1,0,0,0,images/BNJR244701_1.jpg
+GAT258285,https://www.property.co.zw/for-sale/houses-gat258285,2026-11-20,500000.0,houses,3.0,,150.0,4049.0,Harare,Greencroft,-17.784572999999998,30.998625,"Up for grabs is this magnificent, well-established family home set on a spacious 4,049m² stand in the sought-after suburb of Greencroft. This charming golden oldie",GAT258285_1.jpg|GAT258285_2.jpg|GAT258285_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.122363377404328,3333.3333333333335,1,1,25,3.0,1,0,0,1,0,0,0,images/GAT258285_1.jpg
+RWS248144,https://www.property.co.zw/for-sale/houses-rws248144,2026-11-20,330000.0,houses,6.0,6.0,680.0,2000.0,Harare,Mount Pleasant Heights,,,"Exceptional opportunity in Mount Pleasant Heights — a substantial 6-bedroom, 6-bath family home on a generous 2,000 m² stand with 680 m² of built space. The",RWS248144_1.jpg|RWS248144_2.jpg|RWS248144_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.706847933442663,485.29411764705884,1,1,26,1.0,1,0,0,1,0,0,0,images/RWS248144_1.jpg
+GAT231920,https://www.property.co.zw/for-sale/houses-gat231920,2026-11-20,160000.0,houses,5.0,3.0,1000.0,4500.0,Deka,Deka,-18.089292,26.724841,"Discover a rare opportunity to own a stunning riverfront estate on the majestic Zambezi River. This 4,500 sqm property offers breathtaking views of the river and",GAT231920_1.jpg|GAT231920_2.jpg|GAT231920_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.982929094215963,160.0,1,1,26,1.6666666666666667,0,0,1,1,0,0,0,images/GAT231920_1.jpg
+ZNNE259016,https://www.property.co.zw/for-sale/townhouses-znne259016,2026-11-21,135000.0,townhouses,3.0,2.0,200.0,,Harare,Madokero,-17.795656,30.970795,"**3-BEDROOMED HOUSE FOR SALE – MADOKERO | US$135K**
+
+Discover comfortable living in this beautiful 3-bedroom house located in a secure complex in Madokero. The",ZNNE259016_1.jpg|ZNNE259016_2.jpg|ZNNE259016_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.813030057420567,675.0,1,0,24,1.5,1,0,0,0,1,0,0,images/ZNNE259016_1.jpg
+LCRE241450,https://www.property.co.zw/for-sale/flats-apartments-lcre241450,2026-11-20,75000.0,flats-apartments,2.0,1.0,1000.0,,Harare,Ashdown Park,-17.791403,30.980935,"ASHDOWN PARK CLUSTERS FOR SALE – Modern 2-Bedroom Units | From $75,000 (Excl. VAT)
+
+Discover modern living in the heart of Ashdown Park, where comfort,",LCRE241450_1.jpg|LCRE241450_2.jpg|LCRE241450_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.225243392518447,75.0,1,0,25,2.0,1,0,0,0,0,1,0,images/LCRE241450_1.jpg
+BLS253146,https://www.property.co.zw/for-sale/houses-bls253146,2026-11-20,180000.0,houses,4.0,,420.0,1400.0,Harare,Mount Pleasant Heights,-17.76716,31.047792,"A fantastic opportunity to own a spacious property on a 1,400sqm stand, featuring an incomplete double-storey structure that offers plenty of room for",BLS253146_1.jpg|BLS253146_2.jpg|BLS253146_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.100712129872347,428.57142857142856,1,1,23,4.0,1,0,0,1,0,0,0,images/BLS253146_1.jpg
+GAT250894,https://www.property.co.zw/for-sale/houses-gat250894,2026-11-20,450000.0,houses,5.0,3.0,200.0,2400.0,Harare,Quinnington,-17.718004,31.117064,"Nestled in the prestigious suburb of Quinnington, this elegant 5-bedroom executive residence sits on 2,400sqm, offering breathtaking views, a clean Title Deed, 2",GAT250894_1.jpg|GAT250894_2.jpg|GAT250894_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.017002861746503,2250.0,1,1,23,1.6666666666666667,1,0,0,1,0,0,0,images/GAT250894_1.jpg
+SYR256833,https://www.property.co.zw/for-sale/houses-syr256833,2026-11-20,350000.0,houses,3.0,1.0,4000.0,,Harare,Marlborough,-17.755417,31.015565,"*Old Marlborough*
+(Along Marlborough Drive close to Riverside School)
+A 3-bedroom dilapidated house with 2 cottages sitting on an acre. Ideal for cluster",SYR256833_1.jpg|SYR256833_2.jpg|SYR256833_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,12.765688433465597,87.5,1,0,23,3.0,1,0,0,1,0,0,0,images/SYR256833_1.jpg
+P43251721,https://www.property.co.zw/for-sale/houses-p43251721,2026-11-20,14000.0,houses,2.0,1.0,300.0,300.0,Chitungwiza,Chitungwiza,,,"Chitungwiza unit L 2 roomed core house, floor tiled , fenced right round , zesa ,there , borehole water , council cession ,on 300 sqms , USD 14k",P43251721_1.jpg|P43251721_2.jpg|P43251721_3.jpg,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9.546812608597396,46.666666666666664,1,1,28,2.0,0,0,1,1,0,0,0,images/P43251721_1.jpg
+GAT253220,https://www.property.co.zw/for-sale/flats-apartments-gat253220,2026-11-20,65000.0,flats-apartments,1.0,,31.0,,Harare,Avenues,-17.825865,31.056397,"For sale in The Avenues: a clean one bedroomed flat located in a well-maintained block for USD $80,000. The property benefits from City of Harare water supply plus",GAT253220_1.jpg|GAT253220_2.jpg|GAT253220_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.082142548877775,2096.7741935483873,1,0,28,1.0,1,0,0,0,0,1,0,images/GAT253220_1.jpg
+PGP251045,https://www.property.co.zw/for-sale/garden-flats-pgp251045,2026-11-20,300000.0,garden-flats,4.0,3.0,180.0,,Harare,Greendale,-17.815802,31.117617,"Executive 3-bedroom cluster units are now available for sale in Greendale, featuring an airy open-plan kitchen, a large scullery and a dining room and lounge that",PGP251045_1.jpg|PGP251045_2.jpg|PGP251045_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,12.611537753638338,1666.6666666666667,1,0,26,1.3333333333333333,1,0,0,0,0,0,1,images/PGP251045_1.jpg
+SYR253273,https://www.property.co.zw/for-sale/houses-syr253273,2026-11-20,110000.0,houses,3.0,1.0,900.0,900.0,Harare,Parktown,,,"Parktown-110k
+3-bed house, mes sep, lounge and dining room .2 bed cottage, borehole. walled and gated 900sqm  Deeds",SYR253273_1.jpg|SYR253273_2.jpg|SYR253273_3.jpg,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,11.608235644774552,122.22222222222223,1,1,18,3.0,1,0,0,1,0,0,0,images/SYR253273_1.jpg
+PLZP256564,https://www.property.co.zw/for-sale/flats-apartments-plzp256564,2026-11-20,350000.0,flats-apartments,4.0,4.0,430.0,,Harare,Mount Pleasant,-17.771386,31.043279,"MODERN 4-BEDROOM CLUSTER HOME | MOUNT PLEASANT
+
+Discover modern, comfortable living in this beautifully designed 4-bedroom cluster home in the sought-after Mount",PLZP256564_1.jpg|PLZP256564_2.jpg|PLZP256564_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.765688433465597,813.953488372093,1,0,22,1.0,1,0,0,0,0,1,0,images/PLZP256564_1.jpg
+RWS254573,https://www.property.co.zw/for-sale/houses-rws254573,2026-11-20,475000.0,houses,5.0,3.0,350.0,5965.0,Harare,Glen Lorne,,,"Charming family home in coveted Glen Lorne, Harare North — set on a generous 5,965 m² stand with 350 m² of comfortable living space. This solid 5-bedroom, 3-bath",RWS254573_1.jpg|RWS254573_2.jpg|RWS254573_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.071070083016778,1357.142857142857,1,1,28,1.6666666666666667,1,0,0,1,0,0,0,images/RWS254573_1.jpg
+PPK257549,https://www.property.co.zw/for-sale/houses-ppk257549,2026-11-20,85000.0,houses,4.0,2.0,70.0,,Harare,Fidelity,-17.943975000000002,31.065096,"Charming, newly refreshed 4-bedroom, 2-bathroom house for sale in Fidelity, Harare South — ideal for a growing family or investor. The building sits on a generous",PPK257549_1.jpg|PPK257549_2.jpg|PPK257549_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.350406535472453,1214.2857142857142,1,0,26,2.0,1,0,0,1,0,0,0,images/PPK257549_1.jpg
+RDR254310,https://www.property.co.zw/for-sale/houses-rdr254310,2026-11-20,200000.0,houses,3.0,2.0,,230.0,Bulawayo,Burnside,-20.21039,28.618844,"*RODOR* Set on a generous 4 230m² stand, this spacious 3-bedroom property offers exceptional potential in one of Bulawayo’s popular suburbs. With ample land, the",RDR254310_1.jpg|RDR254310_2.jpg|RDR254310_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.206072645530174,,0,1,25,1.5,0,1,0,1,0,0,0,images/RDR254310_1.jpg
+JSPP254452,https://www.property.co.zw/for-sale/flats-apartments-jspp254452,2026-11-20,140000.0,flats-apartments,3.0,3.0,400.0,500.0,Harare,Bluff Hill,,,"Contemporary 3-bedroom, 3-bathroom townhouse apartment in Bluff Hill, Harare West — a smart blend of style, space and security on a 500 m² stand with a total",JSPP254452_1.jpg|JSPP254452_2.jpg|JSPP254452_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.84939770159144,350.0,1,1,27,1.0,1,0,0,0,0,1,0,images/JSPP254452_1.jpg
+SBRE259401,https://www.property.co.zw/for-sale/townhouses-sbre259401,2026-11-21,170000.0,townhouses,3.0,2.0,,,Bulawayo,Hillside,,,"LEANDER VILLAS – LUXURY TOWNHOUSES FOR SALE
+Asking Price: US$170,000
+Property Features
+- Upmarket townhouse development situated at the intersection of Leander",SBRE259401_1.jpg|SBRE259401_2.jpg|SBRE259401_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.043553716032399,,0,0,22,1.5,0,1,0,0,1,0,0,images/SBRE259401_1.jpg
+PGP255811,https://www.property.co.zw/for-sale/houses-pgp255811,2026-11-20,286000.0,houses,4.0,2.0,,248.0,Bulawayo,Burnside,-20.228709,28.617452,"A family home with tiled roofing, sitting on 5 248 square meters on a walled and fenced plot in Burnside, Bulawayo, consisiting of four bedrooms and two bathrooms",PGP255811_1.jpg|PGP255811_2.jpg|PGP255811_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.56374708980199,,0,1,28,2.0,0,1,0,1,0,0,0,images/PGP255811_1.jpg
+RED257740,https://www.property.co.zw/for-sale/houses-red257740,2026-11-20,250000.0,houses,3.0,2.0,,4060.0,Bulawayo,Burnside,-20.211772,28.604597,"This property offers a spacious home set on two pieces of land measuring 4,060sqm and 4,034sqm respectively, providing a combined land area of 8,094sqm.
+
+The",RED257740_1.jpg|RED257740_2.jpg|RED257740_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.429216196844383,,0,1,25,1.5,0,1,0,1,0,0,0,images/RED257740_1.jpg
+GAT245263,https://www.property.co.zw/for-sale/houses-gat245263,2026-11-20,450000.0,houses,4.0,2.0,200.0,13641.0,Harare,Hatfield,-17.877243,31.114322,"Guest and Tanner presents this 13,641sqm property in Hatfield, Prospect, offering excellent potential for residential or commercial use.
+
+The property features a",GAT245263_1.jpg|GAT245263_2.jpg|GAT245263_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.017002861746503,2250.0,1,1,22,2.0,1,0,0,1,0,0,0,images/GAT245263_1.jpg
+PGP147390,https://www.property.co.zw/for-sale/townhouses-pgp147390,2026-11-21,950000.0,townhouses,5.0,4.0,400.0,,Harare,Ballantyne Park,-17.772965,31.105764,"4 large, airy bedrooms with 2 ensuite bathrooms plus a guest toilet.
+2 lounges, open plan dining room and large modern kitchen, pantry, scullery, laundry and a",PGP147390_1.jpg|PGP147390_2.jpg|PGP147390_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,13.764217263576723,2375.0,1,0,27,1.25,1,0,0,0,1,0,0,images/PGP147390_1.jpg
+MAC259430,https://www.property.co.zw/for-sale/houses-mac259430,2026-11-20,97000.0,houses,5.0,2.0,200.0,300.0,Ruwa,Ruwa,,,"Immaculate 5-bedroom, 2-bath family home for sale in Ruwa, Mashonaland East — built on a compact 300 m² stand with a comfortable 200 m² of living space. The",MAC259430_1.jpg|MAC259430_2.jpg|MAC259430_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.48246625748552,485.0,1,1,28,2.5,0,0,1,1,0,0,0,images/MAC259430_1.jpg
+PLZP228365,https://www.property.co.zw/for-sale/houses-plzp228365,2026-11-20,58500.0,houses,5.0,2.0,130.0,,Norton,Maridale,-17.889447,30.655945,"Discover this spacious and newly built family home nestled in the peaceful suburb of Maridale, Norton. The property offers 5 bedrooms, with the main bedroom",PLZP228365_1.jpg|PLZP228365_2.jpg|PLZP228365_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.976782033219948,450.0,1,0,25,2.5,0,0,1,1,0,0,0,images/PLZP228365_1.jpg
+SYR241570,https://www.property.co.zw/for-sale/flats-apartments-syr241570,2026-11-20,100000.0,flats-apartments,3.0,2.0,246.0,,Harare,Rainham,-17.817595,31.046707,"Rainham Family Home for sale?? 
+3 Beds ??? 
+2bathrooms 
+- Located in Rainham Park Gated Community, Kirkman Road
+- Fully equipped kitchen
+- 5000-liter water",SYR241570_1.jpg|SYR241570_2.jpg|SYR241570_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.512925464970229,406.5040650406504,1,0,25,1.5,1,0,0,0,0,1,0,images/SYR241570_1.jpg
+PLZP252952,https://www.property.co.zw/for-sale/townhouses-plzp252952,2026-11-21,340000.0,townhouses,4.0,3.0,600.0,,Harare,Borrowdale,,,Discover contemporary luxury in the heart of boreowdqle with this exclusive gated development of beautifully designed double-storey clusters. Perfectly positioned,PLZP252952_1.jpg|PLZP252952_2.jpg|PLZP252952_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.736700896592344,566.6666666666666,1,0,20,1.3333333333333333,1,0,0,0,1,0,0,images/PLZP252952_1.jpg
+LCRE258932,https://www.property.co.zw/for-sale/houses-lcre258932,2026-11-20,2500000.0,houses,5.0,5.0,1800.0,1800.0,Harare,Umwinsidale,-17.720602,31.186539,"A rare opportunity to own one of Harares finest luxury homes in prestigious Umwinsidale.
+
+This architectural masterpiece offers approximately 1,800sqm of",LCRE258932_1.jpg|LCRE258932_2.jpg|LCRE258932_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,14.73180128983843,1388.888888888889,1,1,21,1.0,1,0,0,1,0,0,0,images/LCRE258932_1.jpg
+ROD254408,https://www.property.co.zw/for-sale/houses-rod254408,2026-11-20,400000.0,houses,3.0,3.0,,,Harare,Glen Lorne,,,"This 3-bedroom starter home has approved plans for extensions.  It is located down a close, in a well-established neighborhood, with access from a panhandle",ROD254408_1.jpg|ROD254408_2.jpg|ROD254408_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.89921982609012,,0,0,24,1.0,1,0,0,1,0,0,0,images/ROD254408_1.jpg
+PRY258060,https://www.property.co.zw/for-sale/houses-pry258060,2026-11-20,25000.0,houses,2.0,,50.0,200.0,Seke,Seke,,,On offer in Unit A Chitungwiza is a 4 doomed core house with sep bath and toilet on 200sqm.Fenced and Gated.Council Cession.,PRY258060_1.jpg|PRY258060_2.jpg|PRY258060_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.126631103850338,500.0,1,1,22,2.0,0,0,1,1,0,0,0,images/PRY258060_1.jpg
+EEL256627,https://www.property.co.zw/for-sale/houses-eel256627,2026-11-20,40000.0,houses,4.0,1.0,,300.0,Bulawayo,Emganwini,-20.220483,28.513384,"House for Sale in Emganwini, Bulawayo
+
+Asking Price: US$40,000
+
+This spacious 4-bedroom house in Emganwini, Bulawayo is set on a 300m² stand and offers a",EEL256627_1.jpg|EEL256627_2.jpg|EEL256627_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.596634733096073,,0,1,25,4.0,0,1,0,1,0,0,0,images/EEL256627_1.jpg
+AKP259853,https://www.property.co.zw/for-sale/houses-akp259853,2026-11-20,45000.0,houses,3.0,1.0,150.0,,Chitungwiza,Chitungwiza,-18.028987,31.1053,"Property Features:
+ - 3 Bedrooms
+ - Lounge
+ - Kitchen
+ - Bathroom and Toilet
+ - Passage
+ - Outside Sink
+ - Walled and Gated
+ 
+ Ownership: Council Cession",AKP259853_1.jpg|AKP259853_2.jpg|AKP259853_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.714417768752456,300.0,1,0,25,3.0,0,0,1,1,0,0,0,images/AKP259853_1.jpg
+NST259712,https://www.property.co.zw/for-sale/flats-apartments-nst259712,2026-11-20,230000.0,flats-apartments,3.0,2.0,178.0,,Harare,Greendale,-17.816657000000003,31.13226,"Modern, spacious and move-in ready. Introducing 31 stylish apartments just 5 minutes from Honeydew Food Lovers Market, with easy access to Msasa and Mutare",NST259712_1.jpg|NST259712_2.jpg|NST259712_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.345834587905333,1292.1348314606741,1,0,24,1.5,1,0,0,0,0,1,0,images/NST259712_1.jpg
+FPC257170,https://www.property.co.zw/for-sale/houses-fpc257170,2026-11-20,280000.0,houses,4.0,4.0,350.0,,Harare,Arlington,-17.901975,31.078262,"Welcome to Arlington East ????—a newly built property designed for comfort, convenience, and long-term value.
+
+Step into the spacious open plan lounge, enjoy the",FPC257170_1.jpg|FPC257170_2.jpg|FPC257170_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.542544882151386,800.0,1,0,24,1.0,1,0,0,1,0,0,0,images/FPC257170_1.jpg
+PBOX259649,https://www.property.co.zw/for-sale/houses-pbox259649,2026-11-20,635000.0,houses,4.0,3.0,426.0,,Harare,Highlands,-17.816085,31.100719,"Nestled in one of Harare's most sought low-density suburbs, this elegant family home offers privacy, space, and tranquillity. The Property Features 4 Bedrooms,",PBOX259649_1.jpg|PBOX259649_2.jpg|PBOX259649_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.36138027787483,1490.6103286384975,1,0,23,1.3333333333333333,1,0,0,1,0,0,0,images/PBOX259649_1.jpg
+BTR242193,https://www.property.co.zw/for-sale/houses-btr242193,2026-11-20,23000.0,houses,2.0,1.0,159.0,300.0,Harare,Granary Park,,,"Granary Phase 2B Core House for Sale
+
+A 4-roomed core house sitting on 300sqm comprising:
+* 2 bedrooms
+* Separate kitchen
+* Dining area
+* Inside",BTR242193_1.jpg|BTR242193_2.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,10.043249494911286,144.65408805031447,1,1,26,2.0,1,0,0,1,0,0,0,images/BTR242193_1.jpg
+CRO255117,https://www.property.co.zw/for-sale/flats-apartments-cro255117,2026-11-20,230000.0,flats-apartments,3.0,2.0,,,Harare,Avenues,-17.815587,31.058262,"Spacious 3-bedroom, 2-bath apartment in the heart of Avenues, Harare CBD — ideal for professionals or a family looking for city convenience with comfortable",CRO255117_1.jpg|CRO255117_2.jpg|CRO255117_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.345834587905333,,0,0,24,1.5,1,0,0,0,0,1,0,images/CRO255117_1.jpg
+CAMI259828,https://www.property.co.zw/for-sale/townhouses-cami259828,2026-11-21,175000.0,townhouses,4.0,3.0,242.0,,Harare,Arlington,,,"Stunning modern townhouse in a secure Arlington, Harare South complex — ideal as an investment or family home. This bright 4-bedroom, 3-bathroom home (main en",CAMI259828_1.jpg|CAMI259828_2.jpg|CAMI259828_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.072541252905651,723.1404958677685,1,0,25,1.3333333333333333,1,0,0,0,1,0,0,images/CAMI259828_1.jpg
+PFIX254367,https://www.property.co.zw/for-sale/houses-pfix254367,2026-11-20,550000.0,houses,6.0,5.0,860.0,,Harare,Mount Pleasant Heights,-17.730805,31.036575,"Welcome to an exceptional family residence nestled in one of Harare’s most sought-after suburbs, Mt Pleasant Heights, Phase 1. This elegant double-storey home",PFIX254367_1.jpg|PFIX254367_2.jpg|PFIX254367_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.217673557208654,639.5348837209302,1,0,23,1.2,1,0,0,1,0,0,0,images/PFIX254367_1.jpg
+HVN252047,https://www.property.co.zw/for-sale/flats-apartments-hvn252047,2026-11-20,60000.0,flats-apartments,2.0,1.0,40.0,,Harare,Eastlea,,,"Bright 2-bedroom, 1-bath apartment for sale in sought-after Eastlea, Harare East. unit offers a smart, efficient layout ideal for first-time buyers or investors. Step into a neat entrance corridor leading to a light-filled lounge with large window and generous seating area — perfect for relaxing or entertaining. The kitchen features solid wooden cupboards, tiled splashback and space for a freestanding stove, ready for everyday cooking. Both bedrooms include built-in cupboards, and the bathroom is practical and functional.  The expansive grounds provide ample communal space and potential parking. Located close to local amenities, schools and transport routes in Eastlea, this apartment offers convenience and value in a central Harare location. Contact us today to arrange a viewing and discover the possibilities this tidy, well-situated flat presents.",HVN252047_1.jpg|HVN252047_2.jpg|HVN252047_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.002099841204238,1500.0,1,0,125,2.0,1,0,0,0,0,1,0,images/HVN252047_1.jpg
+BRST254095,https://www.property.co.zw/for-sale/townhouses-brst254095,2026-11-21,75000.0,townhouses,2.0,1.0,,1530.0,Harare,Westwood,-17.84832,30.975809,"1530sqm stand in the fast-growing suburb of Westwood, features an incomplete double storey structure with a City of Harare approved building plan, giving you a",BRST254095_1.jpg|BRST254095_2.jpg|BRST254095_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.225243392518447,,0,1,25,2.0,1,0,0,0,1,0,0,images/BRST254095_1.jpg
+TAGP259073,https://www.property.co.zw/for-sale/houses-tagp259073,2026-11-21,250000.0,houses,5.0,3.0,650.0,2000.0,Harare,Mt Pleasant Heights,-17.727595,31.039038,"?? FOR SALE – MT PLEASANT HEIGHTS PHASE 2, HARARE
+? 90% COMPLETE – GREAT INVESTMENT OPPORTUNITY!
+A spacious modern home sitting on a generous 2,000sqm stand,",TAGP259073_1.jpg|TAGP259073_2.jpg|TAGP259073_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.429216196844383,384.61538461538464,1,1,27,1.6666666666666667,1,0,0,1,0,0,0,images/TAGP259073_1.jpg
+HFP238163,https://www.property.co.zw/for-sale/houses-hfp238163,2026-11-20,750000.0,houses,3.0,2.0,900.0,,Harare,Avondale - The Ridge,,,"PROPERTY FOR SALE  – AVONDALE THE RIDGE 
+This well-appointed property is situated in the sought-after area of Avondale, The Ridge, and offers spacious living with",HFP238163_1.jpg|HFP238163_2.jpg|HFP238163_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.527828485512494,833.3333333333334,1,0,25,1.5,1,0,0,1,0,0,0,images/HFP238163_1.jpg
+ROD255878,https://www.property.co.zw/for-sale/houses-rod255878,2026-11-20,550000.0,houses,5.0,3.0,,,Harare,Borrowdale,,,"This Large family home comprises of 5 bedrooms, 4 bedrooms in the main house with 1 bedroom and toilet attached to the main house, so could be used as a guest",ROD255878_1.jpg|ROD255878_2.jpg|ROD255878_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.217673557208654,,0,0,31,1.6666666666666667,1,0,0,1,0,0,0,images/ROD255878_1.jpg
+SYR256595,https://www.property.co.zw/for-sale/houses-syr256595,2026-11-20,420000.0,houses,4.0,1.0,4588.0,4588.0,Harare,Mandara,-17.778971,31.14137,"*MANDARA - CLASSIC FAMILY HOME ON 4588m² - $420k USD*
+
+Sky Ryan Properties presents this solid family home in sought-after Mandara.
+
+*House Features:*
+-",SYR256595_1.jpg|SYR256595_2.jpg|SYR256595_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.948009990259552,91.5431560592851,1,1,24,4.0,1,0,0,1,0,0,0,images/SYR256595_1.jpg
+GAT246894,https://www.property.co.zw/for-sale/garden-flats-gat246894,2026-11-20,83000.0,garden-flats,2.0,1.0,100.0,,Harare,Harare City Centre,-17.819584,31.060775,"An income-generating property with scope for more. This first-floor, two-bedroom flat offers investors, legal practitioners and business owners an opportunity to",GAT246894_1.jpg|GAT246894_2.jpg|GAT246894_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.326595886778735,830.0,1,0,21,2.0,1,0,0,0,0,0,1,images/GAT246894_1.jpg
+RWS259674,https://www.property.co.zw/for-sale/houses-rws259674,2026-11-20,150000.0,houses,4.0,3.0,180.0,450.0,Ruwa,Mabvazuva,,,"Modern, move-in ready 4-bedroom, 3-bathroom home in Mabvazuva, Ruwa — perfect for a growing family or investor. Sitting on a neat 450 m² stand with a built-up area",RWS259674_1.jpg|RWS259674_2.jpg|RWS259674_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.918390573078392,833.3333333333334,1,1,28,1.3333333333333333,0,0,1,1,0,0,0,images/RWS259674_1.jpg
+SMY214988,https://www.property.co.zw/for-sale/houses-smy214988,2026-11-20,135000.0,houses,4.0,,800.0,,Harare,Zimre Park,-17.864297,31.205227,"Zimre Park.   Double storey property, comprises of - On the upper floor  with 2 bedrooms, lounge, guest wing with a lounge, kitchen and a bedroom, bathroom/toilet,",SMY214988_1.jpg|SMY214988_2.jpg|SMY214988_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.813030057420567,168.75,1,0,26,4.0,1,0,0,1,0,0,0,images/SMY214988_1.jpg
+PGP227087,https://www.property.co.zw/for-sale/townhouses-pgp227087,2026-11-21,180000.0,townhouses,3.0,2.0,,,Bulawayo,Four Winds,-20.21828,28.58027,"Discover modern living at its finest in this brand-new townhouse development, featuring 18 thoughtfully designed units starting from $160,000
+ 
+ Each spacious",PGP227087_1.jpg|PGP227087_2.jpg|PGP227087_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.100712129872347,,0,0,21,1.5,0,1,0,0,1,0,0,images/PGP227087_1.jpg
+TTPT245790,https://www.property.co.zw/for-sale/flats-apartments-ttpt245790,2026-11-20,320000.0,flats-apartments,3.0,,148.0,,Harare,Avondale,,,"The property offers a comprehensive off-grid solar system alongside a full water reticulation system, ensuring reliable and sustainable utilities. Residents also",TTPT245790_1.jpg|TTPT245790_2.jpg|TTPT245790_3.jpg,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.676076274775909,2162.162162162162,1,0,21,3.0,1,0,0,0,0,1,0,images/TTPT245790_1.jpg
+HEE254376,https://www.property.co.zw/for-sale/houses-hee254376,2026-11-20,320000.0,houses,3.0,2.0,,,Harare,Greengrove,-17.84019,31.128861,"Located very close to the Msasa Industrial Corridor, this property is suitable as a feeder for either commercial or residential project.  Boasting of 3 bedrooms,",HEE254376_1.jpg|HEE254376_2.jpg|HEE254376_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.676076274775909,,0,0,25,1.5,1,0,0,1,0,0,0,images/HEE254376_1.jpg
+SEF256521,https://www.property.co.zw/for-sale/houses-sef256521,2026-11-20,95000.0,houses,5.0,3.0,400.0,,Harare,Glaudina,-17.808432,30.898857,"A house in Glaudina, Harare with five bedrooms, three bathrooms, one lounge, two garages, and one borehole within a walled boundary.
+
+Inside, tiled floors run",SEF256521_1.jpg|SEF256521_2.jpg|SEF256521_3.jpg,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.461632170582678,237.5,1,0,25,1.6666666666666667,1,0,0,1,0,0,0,images/SEF256521_1.jpg
+DSI256067,https://www.property.co.zw/for-sale/houses-dsi256067,2026-11-20,25000.0,houses,2.0,1.0,100.0,200.0,Harare,Mabvuku,-17.843427,31.200929,"Mabvuku core house for sale .
+2 beds,lounge and kitchen.
+Seating on 200sqm 
+Walled and gated 
+Deeds 
+25k negotiable.",DSI256067_1.jpg|DSI256067_2.jpg|DSI256067_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.126631103850338,250.0,1,1,19,2.0,1,0,0,1,0,0,0,images/DSI256067_1.jpg
+SYR258119,https://www.property.co.zw/for-sale/houses-syr258119,2026-11-20,1450000.0,houses,10.0,13.0,4833.0,4833.0,Harare,Mount Pleasant,,,"*MOUNT PLEASANT | MEGA ESTATE ON 4833SQM CORNER STAND | DOUBLE STOREY + 2ND HOUSE | BOREHOLE + SOLAR*
+
+*THE ULTIMATE MULTI-GENERATION ESTATE - 2 RESIDENCES +",SYR258119_1.jpg|SYR258119_2.jpg|SYR258119_3.jpg,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,14.187074114396758,300.02069108214357,1,1,27,0.7692307692307693,1,0,0,1,0,0,0,images/SYR258119_1.jpg
+LEG256931,https://www.property.co.zw/for-sale/houses-leg256931,2026-11-20,160000.0,houses,4.0,2.0,150.0,1996.0,Bindura,Bindura,-17.299941,31.325958,"Spacious 4-bedroom, 2-bath family home on a generous 1,996 m² stand in Bindura, Mashonaland Central. This single-storey red-brick residence (building area 150 m²)",LEG256931_1.jpg|LEG256931_2.jpg|LEG256931_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.982929094215963,1066.6666666666667,1,1,23,2.0,0,0,1,1,0,0,0,images/LEG256931_1.jpg
+KWRZ256448,https://www.property.co.zw/for-sale/houses-kwrz256448,2026-11-20,445000.0,houses,4.0,3.0,900.0,3500.0,Harare,Glen Lorne,-17.741347,31.179576,"Set on 3,500sqm in Glen Lorne, one of Harare's greenest and most sought-after suburbs, this split-level home offers peace, privacy and room to grow. Glen Lorne is",KWRZ256448_1.jpg|KWRZ256448_2.jpg|KWRZ256448_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.005829561148378,494.44444444444446,1,1,27,1.3333333333333333,1,0,0,1,0,0,0,images/KWRZ256448_1.jpg
+GAT251258,https://www.property.co.zw/for-sale/houses-gat251258,2026-11-20,370000.0,houses,4.0,,200.0,,Harare,Hatfield,-17.876375,31.102887000000003,"This spacious and well-maintained residential property offers comfortable family living with excellent development potential. Ideally located in a quiet, serene",GAT251258_1.jpg|GAT251258_2.jpg|GAT251258_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.821258284620408,1850.0,1,0,20,4.0,1,0,0,1,0,0,0,images/GAT251258_1.jpg
+SEF242073,https://www.property.co.zw/for-sale/townhouses-sef242073,2026-11-21,295000.0,townhouses,4.0,4.0,208.0,,Harare,Mount Pleasant,-17.769864,31.039089,"Available for sale is this exquisite 4 bed, 4 bathroom duplex townhouse in Mount Pleasant. Situated in a very secure and private complex with just 13 units. This",SEF242073_1.jpg|SEF242073_2.jpg|SEF242073_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.594730635321957,1418.2692307692307,1,0,28,1.0,1,0,0,0,1,0,0,images/SEF242073_1.jpg
+PGP249917,https://www.property.co.zw/for-sale/houses-pgp249917,2026-11-20,397000.0,houses,2.0,1.0,400.0,8185.0,Mutare,Murambi,,,"Presenting a rare and substantial offering in the sought-after suburb of Murambi, Mutare. This walled and gated property spans a generous 8,185 square meters—a",PGP249917_1.jpg|PGP249917_2.jpg|PGP249917_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.891691559669328,992.5,1,1,24,2.0,0,0,1,1,0,0,0,images/PGP249917_1.jpg
+SBY254370,https://www.property.co.zw/for-sale/houses-sby254370,2026-11-20,1100000.0,houses,6.0,3.0,350.0,1272.0,Harare,Borrowdale Brooke,,,"Set on a generous 1,272 sqm stand within the prestigious Borrowdale Brooke Estate, this impressive six bedroomed residence offers an exceptional blend of",SBY254370_1.jpg|SBY254370_2.jpg|SBY254370_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.9108207377686,3142.8571428571427,1,1,23,2.0,1,0,0,1,0,0,0,images/SBY254370_1.jpg
+RRT248131,https://www.property.co.zw/for-sale/garden-flats-rrt248131,2026-11-20,290000.0,garden-flats,3.0,2.0,300.0,300.0,Harare,Vainona,-17.756147000000002,31.076205,"Discover a spacious, light-filled garden flat in Vainona, Harare North — a 300 m² single-level residence with 3 bedrooms and 2 bathrooms, currently in the final",RRT248131_1.jpg|RRT248131_2.jpg|RRT248131_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.577636201962656,966.6666666666666,1,1,26,1.5,1,0,0,0,0,0,1,images/RRT248131_1.jpg
+HLX247166,https://www.property.co.zw/for-sale/flats-apartments-hlx247166,2026-11-20,140000.0,flats-apartments,2.0,2.0,120.0,,Harare,Newlands,,,"Experience refined living in Newlands with this newly built 2-bedroom apartment, thoughtfully designed for modern comfort and effortless elegance. Boasting premium",HLX247166_1.jpg|HLX247166_2.jpg|HLX247166_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.84939770159144,1166.6666666666667,1,0,21,1.0,1,0,0,0,0,1,0,images/HLX247166_1.jpg
+PGP259378,https://www.property.co.zw/for-sale/houses-pgp259378,2026-11-20,650000.0,houses,4.0,4.0,600.0,,Harare,Mount Pleasant,-17.774012,31.044474,"MT PLEASANT – UPPER EAST Rd
+ LOCATION, SPACE & POTENTIAL
+If you're looking for a solid property in a good location with room to explore different possibilities,",PGP259378_1.jpg|PGP259378_2.jpg|PGP259378_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.38472764187182,1083.3333333333333,1,0,27,1.0,1,0,0,1,0,0,0,images/PGP259378_1.jpg
+ZNNE258394,https://www.property.co.zw/for-sale/townhouses-znne258394,2026-11-21,210000.0,townhouses,4.0,4.0,200.0,,Harare,Marlborough,-17.745465,31.000609,"Marlborough Townhouse for Sale
+
+Experience modern, spacious and secure living in this beautiful townhouse located in the sought-after suburb of Marlborough. The",ZNNE258394_1.jpg|ZNNE258394_2.jpg|ZNNE258394_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.254862809699606,1050.0,1,0,22,1.0,1,0,0,0,1,0,0,images/ZNNE258394_1.jpg
+TEH259610,https://www.property.co.zw/for-sale/houses-teh259610,2026-11-21,43000.0,houses,4.0,,120.0,,Bulawayo,Nketa,,,"4 bed rooms with main bedroom ensuite dining plus sunken lounge. 1 common toilet and bathroom The house was extended. Spacious . Asking price 43 000.Deeds
+4 bed",TEH259610_1.jpg|TEH259610_2.jpg|TEH259610_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,10.668955394675699,358.3333333333333,1,0,28,4.0,0,1,0,1,0,0,0,images/TEH259610_1.jpg
+RDR249365,https://www.property.co.zw/for-sale/houses-rdr249365,2026-11-20,105000.0,houses,1.0,1.0,,,Bulawayo,Kensington,-20.093927,28.727578,"*RODOR* Brick under asbestos dwelling comprising a lounge, bedroom, shower room and unfitted kitchen. The property is serviced by two boreholes (one currently",RDR249365_1.jpg|RDR249365_2.jpg|RDR249365_3.jpg,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.56171562913966,,0,0,23,1.0,0,1,0,1,0,0,0,images/RDR249365_1.jpg
+CDEL242307,https://www.property.co.zw/for-sale/houses-cdel242307,2026-11-20,500000.0,houses,7.0,8.0,550.0,2000.0,Harare,The Grange,-17.769651,31.154077,"An exceptional opportunity to own a magnificent and spacious home in the prestigious suburb of The Grange has arisen. Sitting on a generous 2000m² stand, this",CDEL242307_1.jpg|CDEL242307_2.jpg|CDEL242307_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.122363377404328,909.0909090909091,1,1,26,0.875,1,0,0,1,0,0,0,images/CDEL242307_1.jpg
+PRCL238959,https://www.property.co.zw/for-sale/houses-prcl238959,2026-11-20,1400000.0,houses,6.0,,2500.0,,Harare,Gletwin Park,-17.746579,31.148702,"Set on over an acre of beautifully landscaped grounds, this stunning double-storey home in Gletwin offers the perfect blend of modern luxury, space, and timeless",PRCL238959_1.jpg|PRCL238959_2.jpg|PRCL238959_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,14.151982794585487,560.0,1,0,25,6.0,1,0,0,1,0,0,0,images/PRCL238959_1.jpg
+SYR259678,https://www.property.co.zw/for-sale/garden-flats-syr259678,2026-11-20,90000.0,garden-flats,2.0,1.0,150.0,,Harare,Ashdown Park,,,"??? YOUR DREAM HOME IS CALLING! ???
+
+?? ASKING PRICE: US$90,000
+
+?? MONOWOOD GARDENS | ASHDOWN PARK
+
+?? MODERN 2-BEDROOM APARTMENT FOR SALE!
+
+Looking for",SYR259678_1.jpg|SYR259678_2.jpg|SYR259678_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.407564949312402,600.0,1,0,25,2.0,1,0,0,0,0,0,1,images/SYR259678_1.jpg
+BLS251747,https://www.property.co.zw/for-sale/houses-bls251747,2026-11-20,255000.0,houses,4.0,2.0,400.0,2700.0,Harare,Mount Pleasant Heights,-17.731047,31.033548,"Set on a generous 2,700m² fully walled and gated stand, this impressive residence offers 4 bedrooms, including a luxurious main suite with an en-suite bathroom and",BLS251747_1.jpg|BLS251747_2.jpg|BLS251747_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.449018824140563,637.5,1,1,26,2.0,1,0,0,1,0,0,0,images/BLS251747_1.jpg
+TEH243670,https://www.property.co.zw/for-sale/houses-teh243670,2026-11-21,400000.0,houses,3.0,2.0,450.0,,Harare,Vainona,,,"VAINONA HOUSE FOR SALE.
+In close proximity to SAM LEVY, GROOMBRIDGE, ARUNDEL SHOPPING CENTERS
+
+3 bed room MES
+Kitchen 
+lounge and dining 
+Bathroom and",TEH243670_1.jpg|TEH243670_2.jpg|TEH243670_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.89921982609012,888.8888888888889,1,0,24,1.5,1,0,0,1,0,0,0,images/TEH243670_1.jpg
+SYR235521,https://www.property.co.zw/for-sale/houses-syr235521,2026-11-20,1100000.0,houses,3.0,1.0,,,Harare,Monavale,-17.805069,31.014846,"Monavale near Maranatha School 
+3 beds home sitting on 1.2 hec. Main bedroom with ensuite,Sauna.
+Dining, lounge,bic,Verandah
+Laundry room. 1big Guest room with",SYR235521_1.jpg|SYR235521_2.jpg|SYR235521_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,13.9108207377686,,0,0,23,3.0,1,0,0,1,0,0,0,images/SYR235521_1.jpg
+GAT259688,https://www.property.co.zw/for-sale/townhouses-gat259688,2026-11-21,420000.0,townhouses,4.0,4.0,200.0,,Harare,Alexandra Park,-17.803228,31.061558,"Neat, private and fully off-grid ready 4-bed cluster in a small, exclusive complex of only 4 clusters. Each unit has its own boundary wall for maximum",GAT259688_1.jpg|GAT259688_2.jpg|GAT259688_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.948009990259552,2100.0,1,0,26,1.0,1,0,0,0,1,0,0,images/GAT259688_1.jpg
+SBRE258418,https://www.property.co.zw/for-sale/houses-sbre258418,2026-11-20,170000.0,houses,3.0,2.0,,,Bulawayo,Selbourne Park,,,"SELBORNE BROOKE | NEWLY BUILT 3-BEDROOM HOME
+ 
+ A newly built home offering comfortable and convenient living in Selborne Brooke. 
+ 
+ Property Features:
+ 
+ -",SBRE258418_1.jpg|SBRE258418_2.jpg|SBRE258418_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.043553716032399,,0,0,22,1.5,0,1,0,1,0,0,0,images/SBRE258418_1.jpg
+T19254265,https://www.property.co.zw/for-sale/townhouses-t19254265,2026-11-21,270000.0,townhouses,4.0,4.0,700.0,,Harare,Helensvale,,,"This beautiful townhouse comprises of 4 bedrooms all en-suite and a guest toilet. The contemporary open plan kitchen is fitted with Cesar stone cupboard tops, an",T19254265_1.jpg|T19254265_2.jpg|T19254265_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.506177237980511,385.7142857142857,1,0,26,1.0,1,0,0,0,1,0,0,images/T19254265_1.jpg
+PFIX255812,https://www.property.co.zw/for-sale/houses-pfix255812,2026-11-20,52000.0,houses,4.0,2.0,200.0,,Harare,Granary Park,-17.831329,30.892099,"Discover comfort, security, and total independence in this beautiful and well-maintained family home in the highly sought-after Granary Phase 4
+This property",PFIX255812_1.jpg|PFIX255812_2.jpg|PFIX255812_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.858998997563564,260.0,1,0,22,2.0,1,0,0,1,0,0,0,images/PFIX255812_1.jpg
+RWS238360,https://www.property.co.zw/for-sale/flats-apartments-rws238360,2026-11-20,50000.0,flats-apartments,2.0,2.0,,,Harare,Ashdown Park,,,"Monowood Ashdown Flats offers modern flats for sale, including 2-bedroom and bachelor units, available as complete or shell units. Complete units are move-in ready",RWS238360_1.jpg|RWS238360_2.jpg|RWS238360_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.819778284410283,,0,0,24,1.0,1,0,0,0,0,1,0,images/RWS238360_1.jpg
+PGP250801,https://www.property.co.zw/for-sale/houses-pgp250801,2026-11-20,90000.0,houses,5.0,4.0,400.0,1200.0,Norton,Norton,-17.878345,30.736514,"Unlock the potential of this incomplete residential project in the growing suburb of Mwashuma Park. Set on a generous 1,200sqm stand, the property features an",PGP250801_1.jpg|PGP250801_2.jpg|PGP250801_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.407564949312402,225.0,1,1,25,1.25,0,0,1,1,0,0,0,images/PGP250801_1.jpg
+SEF241483,https://www.property.co.zw/for-sale/houses-sef241483,2026-11-20,475000.0,houses,4.0,3.0,300.0,,Harare,Mount Pleasant,-17.769725,31.046642,"NEW LISTING: SPACIOUS FAMILY RETREAT IN MT PLEASANT
+ Discover the perfect blend of space, comfort, and prestige. Perfectly situated along the sought-after",SEF241483_1.jpg|SEF241483_2.jpg|SEF241483_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.071070083016778,1583.3333333333333,1,0,22,1.3333333333333333,1,0,0,1,0,0,0,images/SEF241483_1.jpg
+PLZP225096,https://www.property.co.zw/for-sale/garden-flats-plzp225096,2026-11-20,110000.0,garden-flats,3.0,2.0,130.0,,Harare,Waterfalls,-17.896451,31.032222,"This beautiful 3-bedroom cluster house offers the perfect blend of comfort and style. With its fitted built-in cupboards (BICs), open-plan kitchen, and lounge,",PLZP225096_1.jpg|PLZP225096_2.jpg|PLZP225096_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.608235644774552,846.1538461538462,1,0,23,1.5,1,0,0,0,0,0,1,images/PLZP225096_1.jpg
+PRCL253673,https://www.property.co.zw/for-sale/houses-prcl253673,2026-11-20,170000.0,houses,6.0,4.0,500.0,800.0,Ruwa,Chipukutu Park,-17.869797,31.226695,"Beautifully presented 6-bedroom (3 ensuites), bathroom,family home in Chipukutu Park, Ruwa, sitting on 800 m². The heart of the house is a modern, chef-ready",PRCL253673_1.jpg|PRCL253673_2.jpg|PRCL253673_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.043553716032399,340.0,1,1,24,1.5,0,0,1,1,0,0,0,images/PRCL253673_1.jpg
+GAT259801,https://www.property.co.zw/for-sale/houses-gat259801,2026-11-20,170000.0,houses,5.0,,200.0,2300.0,Harare,Prospect,-17.892336,31.055672,"A spacious property offering exceptional value and room to make it your own!
+
+Set on 2,300sqm, this property features an incomplete, well-designed 5-bedroom",GAT259801_1.jpg|GAT259801_2.jpg|GAT259801_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.043553716032399,850.0,1,1,23,5.0,1,0,0,1,0,0,0,images/GAT259801_1.jpg
+RWS258244,https://www.property.co.zw/for-sale/houses-rws258244,2026-11-20,160000.0,houses,5.0,4.0,280.0,400.0,Harare,Gletwin Park,,,"A lovely family home Forsale in Madokero.
+$160,000 neg | 400sqm | Ready for deeds.
+
+- 5-bedroom house.
+- 3 bedrooms with en-suite bathrooms.
+- Combined lounge",RWS258244_1.jpg|RWS258244_2.jpg|RWS258244_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.982929094215963,571.4285714285714,1,1,27,1.25,1,0,0,1,0,0,0,images/RWS258244_1.jpg
+T29258251,https://www.property.co.zw/for-sale/houses-t29258251,2026-11-20,300000.0,houses,4.0,4.0,480.0,1120.0,Harare,Mount Pleasant Heights,-17.727595,31.039038,"MOUNT PLEASANT HEIGHTS | 4 HOMES FOR SALE
+
+?? Mount Pleasant Heights. 
+
+??? 4 Bedrooms | 2 Ensuite
+?? Land Size: 1,120m² per home
+?? Building Size:",T29258251_1.jpg|T29258251_2.jpg|T29258251_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.611537753638338,625.0,1,1,27,1.0,1,0,0,1,0,0,0,images/T29258251_1.jpg
+ICP232876,https://www.property.co.zw/for-sale/townhouses-icp232876,2026-11-21,60000.0,townhouses,3.0,,120.0,800.0,Kadoma,Kadoma,-18.369642,29.935247,"Investment opportunity in Kadoma — a compact townhouse complex on an 800 m² stand offering three-bedroom, single-level units (approx. 120 m² each) built for",ICP232876_1.jpg|ICP232876_2.jpg|ICP232876_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.002099841204238,500.0,1,1,24,3.0,0,0,1,0,1,0,0,images/ICP232876_1.jpg
+THRE257322,https://www.property.co.zw/for-sale/houses-thre257322,2026-11-21,200000.0,houses,3.0,,200.0,2000.0,Harare,Gletwin Park,,,"GLETWIN PROPERTY FOR SALE 
+
+-Prime 2,000sqm Stand with a Newly Built 3-Bedroom Cottage!
+
+A beautiful property featuring magnificent finishings, a borehole, and",THRE257322_1.jpg|THRE257322_2.jpg|THRE257322_3.jpg,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,12.206072645530174,1000.0,1,1,22,3.0,1,0,0,1,0,0,0,images/THRE257322_1.jpg
+RWS254299,https://www.property.co.zw/for-sale/flats-apartments-rws254299,2026-11-20,35000.0,flats-apartments,2.0,1.0,120.0,,Harare,Glen Norah,-17.872342,31.227459,"GLEN NORAH A | GROUND FLOOR FLAT FOR SALE
+
+Asking Price: US$35,000
+
+- 2 Bedrooms
+- Lounge & Kitchen
+- Bathroom
+- Ground Floor Unit
+- Title Deed",RWS254299_1.jpg|RWS254299_2.jpg|RWS254299_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.46310334047155,291.6666666666667,1,0,28,2.0,1,0,0,0,0,1,0,images/RWS254299_1.jpg
+LEG258601,https://www.property.co.zw/for-sale/houses-leg258601,2026-11-20,500000.0,houses,5.0,3.0,180.0,4044.0,Harare,Highlands,-17.810627,31.101944,"Spacious 5-bedroom, 3-bathroom family home on a generous 4,044 m² stand in sought-after Highlands, Harare North. This single-storey, ranch-style property (building",LEG258601_1.jpg|LEG258601_2.jpg|LEG258601_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.122363377404328,2777.777777777778,1,1,21,1.6666666666666667,1,0,0,1,0,0,0,images/LEG258601_1.jpg
+XDS254663,https://www.property.co.zw/for-sale/houses-xds254663,2026-11-21,110000.0,houses,4.0,3.0,150.0,,Harare,Madokero,,,"MADOKERO—$110,000 NEGOTIABLE
+
+4 Bedroom House Features: 
+
+Bedrooms: 4, with 2 bedrooms en-suite 
+
+Living Area: Open-plan lounge & dining kitchen: The",XDS254663_1.jpg|XDS254663_2.jpg|XDS254663_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.608235644774552,733.3333333333334,1,0,20,1.3333333333333333,1,0,0,1,0,0,0,images/XDS254663_1.jpg
+BNJR259608,https://www.property.co.zw/for-sale/houses-bnjr259608,2026-11-20,350000.0,houses,4.0,2.0,600.0,,Harare,The Grange,-17.772415,31.137994,"An excellent opportunity to own a beautiful family home in the sought-after The Grange neighbourhood, just off Enterprise Road. The property features four spacious",BNJR259608_1.jpg|BNJR259608_2.jpg|BNJR259608_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.765688433465597,583.3333333333334,1,0,24,2.0,1,0,0,1,0,0,0,images/BNJR259608_1.jpg
+GSRE257143,https://www.property.co.zw/for-sale/townhouses-gsre257143,2026-11-21,380000.0,townhouses,4.0,4.0,350.0,,Harare,Greystone Park,,,"Situated in Greystone Park, in a complex of only 4 units is a townhouse for sale.
+
+The property comprises of 4 bedrooms all with its own bathrooms for added",GSRE257143_1.jpg|GSRE257143_2.jpg|GSRE257143_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.84792653170257,1085.7142857142858,1,0,29,1.0,1,0,0,0,1,0,0,images/GSRE257143_1.jpg
+OAS227381,https://www.property.co.zw/for-sale/townhouses-oas227381,2026-11-21,230000.0,townhouses,3.0,2.0,300.0,,Harare,Groom Bridge,,,"Groombridge, Mt Pleasant – $230,000 (Inclusive of VAT)
+
+An exciting opportunity to own duplex townhouses in the prestigious Groombridge area of Mt Pleasant.",OAS227381_1.jpg|OAS227381_2.jpg|OAS227381_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.345834587905333,766.6666666666666,1,0,23,1.5,1,0,0,0,1,0,0,images/OAS227381_1.jpg
+GAT259760,https://www.property.co.zw/for-sale/houses-gat259760,2026-11-20,750000.0,houses,4.0,2.0,1000.0,,Harare,Kambanji,-17.752695,31.129862000000003,"A residence where nature, space and understated luxury converge.
+
+Set within the prestigious Kambanji neighbourhood, this remarkable estate offers a rare blend",GAT259760_1.jpg|GAT259760_2.jpg|GAT259760_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.527828485512494,750.0,1,0,22,2.0,1,0,0,1,0,0,0,images/GAT259760_1.jpg
+KNP257331,https://www.property.co.zw/for-sale/houses-knp257331,2026-11-20,330000.0,houses,3.0,2.0,,7000.0,Harare,Meyrick Park,,,"Unlock potential of this expansive 7000sqm stand, beautifully arranged across terraced land and offering a rare combination of space, character, and investment",KNP257331_1.jpg|KNP257331_2.jpg|KNP257331_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.706847933442663,,0,1,22,1.5,1,0,0,1,0,0,0,images/KNP257331_1.jpg
+GAT248721,https://www.property.co.zw/for-sale/houses-gat248721,2026-11-20,610000.0,houses,4.0,3.0,350.0,16000.0,Christon Bank,Christon Bank,-17.612819,31.00902,Discover unparalleled tranquility and endless potential with this expansive property located in the serene neighborhood of Christon Bank. Set on over 1.6 hectares,GAT248721_1.jpg|GAT248721_2.jpg|GAT248721_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.321214236149494,1742.857142857143,1,1,23,1.3333333333333333,0,0,1,1,0,0,0,images/GAT248721_1.jpg
+RVRE229835,https://www.property.co.zw/for-sale/flats-apartments-rvre229835,2026-11-20,67000.0,flats-apartments,2.0,1.0,85.0,,Harare,Eastlea,,,"Neat 2-bedroom, 1-bath apartment in the heart of Eastlea — perfect for small families, professionals or investors. Set in a solid brick building with private",RVRE229835_1.jpg|RVRE229835_2.jpg|RVRE229835_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.112447898373103,788.2352941176471,1,0,25,2.0,1,0,0,0,0,1,0,images/RVRE229835_1.jpg
+IPPR255016,https://www.property.co.zw/for-sale/houses-ippr255016,2026-11-20,550000.0,houses,6.0,4.0,800.0,,Harare,Greystone Park,,,If looking for the ultimate Harare North address - look no further !!. Situated on Binton Road—one of Greystone Park’s most sought-after road is this,IPPR255016_1.jpg|IPPR255016_2.jpg|IPPR255016_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.217673557208654,687.5,1,0,25,1.5,1,0,0,1,0,0,0,images/IPPR255016_1.jpg
+PGP244926,https://www.property.co.zw/for-sale/houses-pgp244926,2026-11-20,250000.0,houses,4.0,2.0,,,Bulawayo,Burnside,-20.201651,28.60555,"In the leafy suburb of Burnside, this spacious residence offers a perfect blend of comfort and potential. 
+ 
+ Designed for both relaxed family living and",PGP244926_1.jpg|PGP244926_2.jpg|PGP244926_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.429216196844383,,0,0,24,2.0,0,1,0,1,0,0,0,images/PGP244926_1.jpg
+KWRZ259134,https://www.property.co.zw/for-sale/houses-kwrz259134,2026-11-20,250000.0,houses,3.0,2.0,700.0,3547.0,Kariba,Kariba,,,"Set on an elevated, fully walled 3,547 m² titled stand in Baobab Ridge, one of Kariba's most sought-after addresses, this single-storey home looks out over the",KWRZ259134_1.jpg|KWRZ259134_2.jpg|KWRZ259134_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.429216196844383,357.14285714285717,1,1,26,1.5,0,0,1,1,0,0,0,images/KWRZ259134_1.jpg
+DDN257160,https://www.property.co.zw/for-sale/houses-ddn257160,2026-11-20,600000.0,houses,4.0,3.0,300.0,2800.0,Harare,Gunhill,,,"Spacious family home in sought-after Gunhill, Harare North — 4 bedrooms, 3 bathrooms on a generous 2,800 m² stand with approximately 300 m² of built area. As shown",DDN257160_1.jpg|DDN257160_2.jpg|DDN257160_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.304684934198283,2000.0,1,1,28,1.3333333333333333,1,0,0,1,0,0,0,images/DDN257160_1.jpg
+JSPP214038,https://www.property.co.zw/for-sale/garden-flats-jspp214038,2026-11-20,200000.0,garden-flats,2.0,1.0,150.0,,Harare,Avondale,-17.817981,31.031158,"Discover the perfect blend of comfort and convenience in this charming garden flat located in the heart of Avondale, Harare North. This delightful property offers",JSPP214038_1.jpg|JSPP214038_2.jpg|JSPP214038_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.206072645530174,1333.3333333333333,1,0,25,2.0,1,0,0,0,0,0,1,images/JSPP214038_1.jpg
+PGP216276,https://www.property.co.zw/for-sale/flats-apartments-pgp216276,2026-11-20,208000.0,flats-apartments,4.0,3.0,197.0,,Harare,Marlborough,-17.745919,31.000958,"Discover modern living at its finest in this elegant near comletion, semi-detached duplex cluster unit, nestled within an exclusive complex of just 8 homes.",PGP216276_1.jpg|PGP216276_2.jpg|PGP216276_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.245293358683455,1055.8375634517768,1,0,24,1.3333333333333333,1,0,0,0,0,1,0,images/PGP216276_1.jpg
+GLRE249250,https://www.property.co.zw/for-sale/houses-glre249250,2026-11-20,225000.0,houses,4.0,4.0,450.0,,Harare,Marlborough,-17.753352,31.014301,"Modern Double-Storey Family Home for Sale – Marlborough, Harare
+?? Asking Price: USD 225,000
+
+Discover contemporary living in this beautifully finished",GLRE249250_1.jpg|GLRE249250_2.jpg|GLRE249250_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.323855681186558,500.0,1,0,21,1.0,1,0,0,1,0,0,0,images/GLRE249250_1.jpg
+GAT258419,https://www.property.co.zw/for-sale/houses-gat258419,2026-11-20,180000.0,houses,3.0,2.0,300.0,1004.0,Harare,Meyrick Park,-17.791339999999998,31.007545,"Space for family living, with the added benefit of a separate cottage. Set on 1,004m² approximately 7km from Harare CBD, this well-maintained property offers a",GAT258419_1.jpg|GAT258419_2.jpg|GAT258419_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,12.100712129872347,600.0,1,1,25,1.5,1,0,0,1,0,0,0,images/GAT258419_1.jpg
+PGP259316,https://www.property.co.zw/for-sale/houses-pgp259316,2026-11-20,215000.0,houses,4.0,3.0,295.0,,Harare,Bluff Hill,,,"Lovely home with for bedrooms in Bluffhill. It has an open plan lounge, dining area and a well   fitted kitchen. The main bedroom is ensuite and making it complete",PGP259316_1.jpg|PGP259316_2.jpg|PGP259316_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,12.2783933071098,728.8135593220339,1,0,29,1.3333333333333333,1,0,0,1,0,0,0,images/PGP259316_1.jpg
+TPR259721,https://www.property.co.zw/for-sale/houses-tpr259721,2026-11-21,28000.0,houses,2.0,1.0,50.0,200.0,Harare,Mufakose,-17.864476999999997,30.927742,"Charming entry-level home in Mufakose — a solid 2-bedroom, 1-bathroom house on a 200 m² stand with a compact 50 m² building footprint. The exterior shown in the",TPR259721_1.jpg|TPR259721_2.jpg|TPR259721_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.239959789157341,560.0,1,1,28,2.0,1,0,0,1,0,0,0,images/TPR259721_1.jpg
+RRT202598,https://www.property.co.zw/for-sale/houses-rrt202598,2026-11-20,1500000.0,houses,3.0,3.0,350.0,,Kariba,Kariba,-16.516554,28.849671,"On offer is this property ideally located, close to the airport between Lomagundi Lakeside and Mopani Bay in an area with lake frontage boasting exquisite views",RRT202598_1.jpg|RRT202598_2.jpg|RRT202598_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,14.22097566607244,4285.714285714285,1,0,26,1.0,0,0,1,1,0,0,0,images/RRT202598_1.jpg
+PGP259021,https://www.property.co.zw/for-sale/houses-pgp259021,2026-11-20,500000.0,houses,4.0,3.0,550.0,4048.0,Harare,Highlands,,,"Set on a generous 4,048 m² stand in the sought-after suburb of Highlands, this spacious family home offers comfortable living with excellent potential to make it",PGP259021_1.jpg|PGP259021_2.jpg|PGP259021_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.122363377404328,909.0909090909091,1,1,26,1.3333333333333333,1,0,0,1,0,0,0,images/PGP259021_1.jpg
+MAC258152,https://www.property.co.zw/for-sale/houses-mac258152,2026-11-20,160000.0,houses,3.0,1.0,350.0,942.0,Harare,Mabelreign,,,"Solid family home in sought-after Mabelreign — a practical 3-bedroom, 1-bath residence sitting on a generous 942 m² stand with approximately 350 m² under roof. The",MAC258152_1.jpg|MAC258152_2.jpg|MAC258152_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.982929094215963,457.14285714285717,1,1,26,3.0,1,0,0,1,0,0,0,images/MAC258152_1.jpg
+MRE258585,https://www.property.co.zw/for-sale/houses-mre258585,2026-11-20,45000.0,houses,4.0,2.0,,,Bulawayo,Nketa,-20.200829,28.531322,Looking for space for the whole family? This well-laid-out 4-bedroom home in Nketa 7 offers generous living areas and the security of a walled and gated,MRE258585_1.jpg|MRE258585_2.jpg|MRE258585_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.714417768752456,,0,0,26,2.0,0,1,0,1,0,0,0,images/MRE258585_1.jpg
+HAPB250446,https://www.property.co.zw/for-sale/flats-apartments-hapb250446,2026-11-20,180000.0,flats-apartments,4.0,3.0,100.0,,Harare,Marlborough,,,"Modern Duplex semi detached apartments
+Four bedrooms
+Two en-suites
+Open plan kitchen and lounge
+Borehole
+Solar system
+
+Sectional Title deeds",HAPB250446_1.jpg|HAPB250446_2.jpg|HAPB250446_3.jpg,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.100712129872347,1800.0,1,0,20,1.3333333333333333,1,0,0,0,0,1,0,images/HAPB250446_1.jpg
+PGP258548,https://www.property.co.zw/for-sale/houses-pgp258548,2026-11-20,80000.0,houses,4.0,2.0,271.0,644.0,Harare,Ashdown Park,,,"For Sale is an Incomplete House in Ashdown Park sitting on 644 sqm.
+
+The property has 271 sqm of built at ring beam level with provisions for 4 bedrooms (2",PGP258548_1.jpg|PGP258548_2.jpg|PGP258548_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.289781913656018,295.2029520295203,1,1,30,2.0,1,0,0,1,0,0,0,images/PGP258548_1.jpg
+RVL251469,https://www.property.co.zw/for-sale/garden-flats-rvl251469,2026-11-20,95000.0,garden-flats,2.0,1.0,120.0,,Harare,Greendale North,-17.826896,31.110949,"Incomplete Cluster Houses for Sale – Coronation Avenue, Greendale
+
+Discover an excellent opportunity to own an incomplete cluster home in the sought-after suburb",RVL251469_1.jpg|RVL251469_2.jpg|RVL251469_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.461632170582678,791.6666666666666,1,0,23,2.0,1,0,0,0,0,0,1,images/RVL251469_1.jpg
+SEF241291,https://www.property.co.zw/for-sale/houses-sef241291,2026-11-20,410000.0,houses,5.0,3.0,500.0,11000.0,Harare,Glaudina,-17.794822999999997,30.885982,"Exceptional opportunity in Glaudina, Harare West — a substantial 5-bedroom, 3-bathroom family home set on a commanding 11,000 m² stand with a 500 m² built",SEF241291_1.jpg|SEF241291_2.jpg|SEF241291_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.92391243868049,820.0,1,1,25,1.6666666666666667,1,0,0,1,0,0,0,images/SEF241291_1.jpg
+PRV234192,https://www.property.co.zw/for-sale/townhouses-prv234192,2026-11-21,25000.0,townhouses,4.0,2.0,280.0,325.0,Centenary,Centenary,,,"This property features:
+A 3-roomed core house (1 bedroom)
+A 7-roomed main house (4 bedrooms).
+Fenced on 325 sqm.
+Title Deeds, ready for transfer.",PRV234192_1.jpg|PRV234192_2.jpg|PRV234192_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.126631103850338,89.28571428571429,1,1,24,2.0,0,0,1,0,1,0,0,images/PRV234192_1.jpg
+SYR253555,https://www.property.co.zw/for-sale/houses-syr253555,2026-11-20,110000.0,houses,5.0,1.0,462.0,462.0,Harare,Ardbennie,-17.877601,31.023328,"ARDBENNIE GARDENS | US$110 000 | TITLE DEEDS  
+5-Bed Family Home | 462sqm
+
+A solid family home in one of Harare’s sought-after southern suburbs. Move-in ready",SYR253555_1.jpg|SYR253555_2.jpg|SYR253555_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.608235644774552,238.0952380952381,1,1,26,5.0,1,0,0,1,0,0,0,images/SYR253555_1.jpg
+CSL259722,https://www.property.co.zw/for-sale/houses-csl259722,2026-11-20,65000.0,houses,4.0,1.0,150.0,,Harare,Glen View,,,"A house in Glen View, Harare with four bedrooms, one bathroom, and one lounge. The main living areas include a dining room, a fitted kitchen, and a fireplace, with",CSL259722_1.jpg|CSL259722_2.jpg|CSL259722_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.082142548877775,433.3333333333333,1,0,29,4.0,1,0,0,1,0,0,0,images/CSL259722_1.jpg
+DFP249723,https://www.property.co.zw/for-sale/houses-dfp249723,2026-11-20,75000.0,houses,3.0,2.0,150.0,,Ruwa,Adelaide Park,,,"Immaculate 3 bedroomed house 
+Main bedroom En-suite 
+Fitted kitchen
+B.i.cs in every bedroom 
+Walled and gated 
+CCTV 
+Alarm system 
+Zesa (Area fully serviced",DFP249723_1.jpg|DFP249723_2.jpg|DFP249723_3.jpg,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,11.225243392518447,500.0,1,0,23,1.5,0,0,1,1,0,0,0,images/DFP249723_1.jpg
+ACH257590,https://www.property.co.zw/for-sale/houses-ach257590,2026-11-20,200000.0,houses,3.0,,180.0,3000.0,Harare,Shawasha Hills,,,"3 beds Incomplete cottage, separate bathroom  and toilet on 3000sqm flat ground, Local Government Cession Negotiable",ACH257590_1.jpg|ACH257590_2.jpg|ACH257590_3.jpg,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,12.206072645530174,1111.111111111111,1,1,16,3.0,1,0,0,1,0,0,0,images/ACH257590_1.jpg
+RRT252541,https://www.property.co.zw/for-sale/garden-flats-rrt252541,2026-11-20,80000.0,garden-flats,2.0,1.0,500.0,3600.0,Harare,Southlea Park,,,"Garden flat for sale in Southlea Park, Harare South — a rare mix of established living and expansive land. This 2-bedroom, 1-bath unit sits on a generous 3,600 m²",RRT252541_1.jpg|RRT252541_2.jpg|RRT252541_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.289781913656018,160.0,1,1,29,2.0,1,0,0,0,0,0,1,images/RRT252541_1.jpg
+THRE257196,https://www.property.co.zw/for-sale/flats-apartments-thre257196,2026-11-20,30000.0,flats-apartments,2.0,1.0,100.0,,Harare,Mufakose,,,"SALE: 2-BEDROOM GROUND-FLOOR FLAT! ??
+? COMFORT • CONVENIENCE • GREAT INVESTMENT OPPORTUNITY!
+Looking for a comfortable and conveniently located home? This 2-bedroom ground-floor flat offers a fantastic opportunity for homeowners, small families, or property investors.
+? 2 well-sized bedrooms
+? Convenient ground-floor access
+? Ideal for personal occupation or rental investment
+? A great opportunity to own property and build long-term value
+?? DON’T MISS OUT ON THIS OPPORTUNITY!
+?? Contact us today for more details, pricing, and viewing arrangements.
+?? Your next home or investment could be just one call away!",THRE257196_1.jpg|THRE257196_2.jpg|THRE257196_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10.308952660644293,300.0,1,0,93,2.0,1,0,0,0,0,1,0,images/THRE257196_1.jpg
+PGP257297,https://www.property.co.zw/for-sale/flats-apartments-pgp257297,2026-11-20,195000.0,flats-apartments,3.0,2.0,200.0,,Harare,Greencroft,,,"We are proud to present an exceptional, exclusive boutique development consisting of four architecturally stunning residences.
+Each residence features three",PGP257297_1.jpg|PGP257297_2.jpg|PGP257297_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.180754837545884,975.0,1,0,20,1.5,1,0,0,0,0,1,0,images/PGP257297_1.jpg
+RWS258612,https://www.property.co.zw/for-sale/garden-flats-rws258612,2026-11-20,110000.0,garden-flats,2.0,1.0,,,Harare,Strathaven,-17.793314,31.019125,"GARDEN FLAT FOR SALE – STRATHAVEN 
+
+Enjoy comfortable living in this neat and well-maintained garden flat featuring:
+2 bedrooms
+Spacious lounge
+Neat",RWS258612_1.jpg|RWS258612_2.jpg|RWS258612_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.608235644774552,,0,0,22,2.0,1,0,0,0,0,0,1,images/RWS258612_1.jpg
+LEG258692,https://www.property.co.zw/for-sale/houses-leg258692,2026-11-20,210000.0,houses,3.0,2.0,120.0,,Harare,Greendale North,-17.822121,31.129417,"Stunning modern 3-bedroom, 2-bath home in Greendale North — perfect for first-time buyers or a low-maintenance family. septic tanks available , ZESA pending ,",LEG258692_1.jpg|LEG258692_2.jpg|LEG258692_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.254862809699606,1750.0,1,0,24,1.5,1,0,0,1,0,0,0,images/LEG258692_1.jpg
+HFP258161,https://www.property.co.zw/for-sale/houses-hfp258161,2026-11-20,110000.0,houses,4.0,2.0,500.0,720.0,Harare,Mainway Meadows,,,"?? FOR SALE | 4-BEDROOM HOUSE – MAINWAY MEADOWS, WATERFALLS
+?? Asking Price: US$110,000
+?? Location: Mainway Meadows, Waterfalls, Harare
+?? Land Size: 720m²
+??",HFP258161_1.jpg|HFP258161_2.jpg|HFP258161_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.608235644774552,220.0,1,1,25,2.0,1,0,0,1,0,0,0,images/HFP258161_1.jpg
+CLD225143,https://www.property.co.zw/for-sale/houses-cld225143,2026-11-20,120000.0,houses,4.0,2.0,250.0,700.0,Harare,Mainway Meadows,,,"Solid family home in Mainway Meadows, Harare South — 4 bedrooms, 2 bathrooms on a 700 m² stand with a comfortable 250 m² under roof. The single-level house sits",CLD225143_1.jpg|CLD225143_2.jpg|CLD225143_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.695247021764184,480.0,1,1,29,2.0,1,0,0,1,0,0,0,images/CLD225143_1.jpg
+PRCL257251,https://www.property.co.zw/for-sale/garden-flats-prcl257251,2026-11-20,170000.0,garden-flats,2.0,1.0,80.0,80.0,Harare,Avondale,-17.79115,31.033796,"Charming garden flat for sale in sought-after Avondale, Harare North — a neat, low-maintenance 80 m² unit on a substantial 4 000 m² stand. This bright ground-level",PRCL257251_1.jpg|PRCL257251_2.jpg|PRCL257251_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,12.043553716032399,2125.0,1,1,27,2.0,1,0,0,0,0,0,1,images/PRCL257251_1.jpg
+SYR256828,https://www.property.co.zw/for-sale/houses-syr256828,2026-11-20,220000.0,houses,4.0,1.0,1000.0,,Harare,Westgate,,,"*WESTGATE ADLYN  HOUSE FOR SALE*
+
+*AVAILABLE FOR IMMEDIATE OCCUPATION*
+*Neat and solid 4 bedroomed house main bedroom with ensuite bathing and Walk in dressing",SYR256828_1.jpg|SYR256828_2.jpg|SYR256828_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.301382825334498,220.0,1,0,24,4.0,1,0,0,1,0,0,0,images/SYR256828_1.jpg
+TPR258718,https://www.property.co.zw/for-sale/houses-tpr258718,2026-11-21,23000.0,houses,2.0,1.0,70.0,,Harare,Dzivarasekwa,-17.783943999999998,30.905648000000003,Charming starter home in Dzivarasekwa — a practical investment or first-time purchase  single-storey house. The property offers 2 bedrooms and 1 bathroom with,TPR258718_1.jpg|TPR258718_2.jpg|TPR258718_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.043249494911286,328.57142857142856,1,0,23,2.0,1,0,0,1,0,0,0,images/TPR258718_1.jpg
+RPR248027,https://www.property.co.zw/for-sale/houses-rpr248027,2026-11-20,65000.0,houses,6.0,1.0,179.0,,Harare,Kuwadzana,,,"KUWADZANA  HOUSE FOR SALE 
+
+6 bedrooms house with kitchen, dinning  and lounge, toilet and bath. Tiles and ceiling , walled and gated, title deeds available.",RPR248027_1.jpg|RPR248027_2.jpg|RPR248027_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.082142548877775,363.12849162011173,1,0,25,6.0,1,0,0,1,0,0,0,images/RPR248027_1.jpg
+CSL259770,https://www.property.co.zw/for-sale/houses-csl259770,2026-11-20,150000.0,houses,4.0,2.0,200.0,,Harare,New Marlborough,-17.742229,30.978956,"A house on a walled plot in Marlborough, Harare, with four bedrooms and two bathrooms. The paved driveway runs in from a gated entrance, and one garage sits at the",CSL259770_1.jpg|CSL259770_2.jpg|CSL259770_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.918390573078392,750.0,1,0,30,2.0,1,0,0,1,0,0,0,images/CSL259770_1.jpg
+RRT252157,https://www.property.co.zw/for-sale/garden-flats-rrt252157,2026-11-20,115000.0,garden-flats,3.0,2.0,161.0,,Harare,Hatfield,,,"SECURE YOUR DREAM HOME AT 7 on Winson
+ A modern, secure, and comfortable gated community is coming soon - and you don't want to miss out! 
+ 
+ What's on offer:",RRT252157_1.jpg|RRT252157_2.jpg|RRT252157_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.652687407345388,714.2857142857143,1,0,29,1.5,1,0,0,0,0,0,1,images/RRT252157_1.jpg
+BNJR255259,https://www.property.co.zw/for-sale/houses-bnjr255259,2026-11-20,90000.0,houses,4.0,2.0,90.0,,Harare,Sandton Park,,,"Set on its own yard in Sandton Park, Harare, this home opens to four bedrooms, three bathrooms, and one lounge, with a dining room adjacent to the main living",BNJR255259_1.jpg|BNJR255259_2.jpg|BNJR255259_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,11.407564949312402,1000.0,1,0,29,2.0,1,0,0,1,0,0,0,images/BNJR255259_1.jpg
+FTPA258830,https://www.property.co.zw/for-sale/houses-ftpa258830,2026-11-20,220000.0,houses,4.0,3.0,60.0,1342.0,Harare,Sentosa,,,"Beautifully positioned 4-bedroom family home on Waverley Close, corner Westminster Ave.
+
+Sitting on 1,342 sqm, the property features 3 bathrooms (1 en-suite),",FTPA258830_1.jpg|FTPA258830_2.jpg|FTPA258830_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.301382825334498,3666.6666666666665,1,1,22,1.3333333333333333,1,0,0,1,0,0,0,images/FTPA258830_1.jpg
+SBRE255610,https://www.property.co.zw/for-sale/houses-sbre255610,2026-11-20,75000.0,houses,5.0,3.0,,,Harare,Charlotte Brooke,,,"5-BEDROOM HOUSE – CHARLOTTE BROOKE, HARARE FOR SALE PRICE USD $75,000
+
+? 5 spacious bedrooms
+? Large living room
+? 2 bedrooms with sliding doors & balconies
+?",SBRE255610_1.jpg|SBRE255610_2.jpg|SBRE255610_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.225243392518447,,0,0,28,1.6666666666666667,1,0,0,1,0,0,0,images/SBRE255610_1.jpg
+RWS255465,https://www.property.co.zw/for-sale/houses-rws255465,2026-11-20,500000.0,houses,7.0,7.0,800.0,,Harare,Emerald Hill,-17.770077,31.02289,"EMERALD HILL, HARARE | US$0m² Built-Up Area | 2,000m² Stand
+
+SPACIOUS • SECURE • VERSATILE
+Impressive double-storey property offering abundant indoor space and",RWS255465_1.jpg|RWS255465_2.jpg|RWS255465_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.122363377404328,625.0,1,0,23,1.0,1,0,0,1,0,0,0,images/RWS255465_1.jpg
+PGP250022,https://www.property.co.zw/for-sale/houses-pgp250022,2026-11-20,165000.0,houses,4.0,3.0,,804.0,Harare,Cranborne,,,"Situated on a generous 804 square metre stand, this well-maintained property offers comfortable family living with the added benefit of income-generating",PGP250022_1.jpg|PGP250022_2.jpg|PGP250022_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.013700752882718,,0,1,21,1.3333333333333333,1,0,0,1,0,0,0,images/PGP250022_1.jpg
+FTPA255691,https://www.property.co.zw/for-sale/houses-ftpa255691,2026-11-20,850000.0,houses,5.0,4.0,500.0,,Harare,Borrowdale Brooke,-17.720335,31.137389,"VIRTUAL ONLINE AUCTION ALERT - 14- 18 DECEMBER 2026
+ 
+ To REGISTER TO BID NOW visit www. Fastinpropertyauctions.com
+ 
+ STARTING BID $750,000. This home is",FTPA255691_1.jpg|FTPA255691_2.jpg|FTPA255691_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,13.652991628466498,1700.0,1,0,23,1.25,1,0,0,1,0,0,0,images/FTPA255691_1.jpg
+JSPP252445,https://www.property.co.zw/for-sale/garden-flats-jspp252445,2026-11-20,190000.0,garden-flats,3.0,2.0,188.0,2155.0,Harare,Highlands,,,"Stunning opportunity in Highlands, Harare North — three-bedroom, two-bath contemporary apartments in a tasteful terrace development on a generous 2,155 m² stand",JSPP252445_1.jpg|JSPP252445_2.jpg|JSPP252445_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12.154779351142624,1010.6382978723404,1,1,22,1.5,1,0,0,0,0,0,1,images/JSPP252445_1.jpg
+HVN247574,https://www.property.co.zw/for-sale/houses-hvn247574,2026-11-20,50000.0,houses,3.0,1.0,170.0,,Harare,Budiriro,-17.890505,30.921126,"On offer is this 3 bedroomed house in the Budiriro CABS AREA,a fully serviced area with sewer,tarred roads ,zesa all available. Property has full title deeds",HVN247574_1.jpg|HVN247574_2.jpg|HVN247574_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10.819778284410283,294.11764705882354,1,0,26,3.0,1,0,0,1,0,0,0,images/HVN247574_1.jpg
+GAT251307,https://www.property.co.zw/for-sale/houses-gat251307,2026-11-20,330000.0,houses,7.0,7.0,300.0,,Harare,Hogerty Hill,-17.708554999999997,31.127185,"Property Features:
+ * 7 Bedrooms (all ensuite)
+ * Triple lock-up garage
+ * 3 Lounges
+ * Dining room
+ * Spacious kitchen, scullery & pantry
+ *",GAT251307_1.jpg|GAT251307_2.jpg|GAT251307_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,12.706847933442663,1100.0,1,0,24,1.0,1,0,0,1,0,0,0,images/GAT251307_1.jpg
+FAC254369,https://www.property.co.zw/for-sale/townhouses-fac254369,2026-11-21,120000.0,townhouses,2.0,2.0,147.0,,Bulawayo,Burnside,-20.219075,28.613281,"2 Bedroom Townhouse, Burnside
+A neat, well-planned townhouse in the sought-after Burnside suburb ideal for a small family or as a low-maintenance",FAC254369_1.jpg|FAC254369_2.jpg|FAC254369_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.695247021764184,816.3265306122449,1,0,22,1.0,0,1,0,0,1,0,0,images/FAC254369_1.jpg
+SEF254612,https://www.property.co.zw/for-sale/houses-sef254612,2026-11-20,150000.0,houses,4.0,,380.0,,Bulawayo,Woodville,-20.083728,28.663628,"Sprawling across two acres of prime land, this property presents a rare and versatile investment opportunity characterized by vast space, established",SEF254612_1.jpg|SEF254612_2.jpg|SEF254612_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.918390573078392,394.7368421052632,1,0,21,4.0,0,1,0,1,0,0,0,images/SEF254612_1.jpg
+RWS241484,https://www.property.co.zw/for-sale/houses-rws241484,2026-11-20,280000.0,houses,4.0,5.0,210.0,,Harare,Arlington,,,"Arlington East, newly built house
+-  4 bedrooms (main with walk-in closet, all ensuite, built-in cupboards)
+- Modern fitted, open-plan lounge and dining
+-",RWS241484_1.jpg|RWS241484_2.jpg|RWS241484_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,12.542544882151386,1333.3333333333333,1,0,24,0.8,1,0,0,1,0,0,0,images/RWS241484_1.jpg
+BTR258641,https://www.property.co.zw/for-sale/houses-btr258641,2026-11-20,240000.0,houses,7.0,2.0,568.0,,Harare,Brookview,-17.687323,31.141268,"An incomplete double-storey main house offering generous accommodation, featuring 7 bedrooms, a main ensuite (MES), 3 lounges, a kitchen, dining room and bar area.",BTR258641_1.jpg|BTR258641_2.jpg|BTR258641_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,12.388394202324129,422.53521126760563,1,0,24,3.5,1,0,0,1,0,0,0,images/BTR258641_1.jpg
+CHRE258852,https://www.property.co.zw/for-sale/houses-chre258852,2026-11-20,2500000.0,houses,5.0,7.0,900.0,1800.0,Harare,Umwinsidale,-17.713328999999998,31.187506,"UMWINSDALE PROPERTY| USD $2.5 USD MILLION
+Title Deeds
+An exceptional luxury residence in Umwinsidale offering approximately 1,800sqm under roof across 3",CHRE258852_1.jpg|CHRE258852_2.jpg|CHRE258852_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,14.73180128983843,2777.777777777778,1,1,21,0.7142857142857143,1,0,0,1,0,0,0,images/CHRE258852_1.jpg
+JPC253853,https://www.property.co.zw/for-sale/houses-jpc253853,2026-11-20,650000.0,houses,5.0,3.0,,8094.0,Bulawayo,Burnside,,,"Burnside 2 acres of space trees and tranquillity sits a magnificent 5 bedroomed home, with 2 spacious lounges, a modern country kitchen, separate scullery and walk",JPC253853_1.jpg|JPC253853_2.jpg|JPC253853_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13.38472764187182,,0,1,26,1.6666666666666667,0,1,0,1,0,0,0,images/JPC253853_1.jpg
+OAS255992,https://www.property.co.zw/for-sale/townhouses-oas255992,2026-11-21,150000.0,townhouses,3.0,,180.0,,Bulawayo,Burnside,,,"Enjoy stylish, secure and convenient living in this beautiful 3-bedroom townhouse, set in a sought-after gated community.
+Features: • 3 bedrooms, all ensuite
+•",OAS255992_1.jpg|OAS255992_2.jpg|OAS255992_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11.918390573078392,833.3333333333334,1,0,24,3.0,0,1,0,0,1,0,0,images/OAS255992_1.jpg
+PRCL254636,https://www.property.co.zw/for-sale/townhouses-prcl254636,2026-11-21,100000.0,townhouses,3.0,2.0,150.0,,Harare,Nkwisi Gardens,-17.809876,30.964731,"Modern Shell-Stage Cluster House | Exclusive Complex of 18 Units
+
+Location: Tynwald Drive, Tynwald, Harare 
+
+Positioned within a private 18-unit residential",PRCL254636_1.jpg|PRCL254636_2.jpg|PRCL254636_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.512925464970229,666.6666666666666,1,0,21,1.5,1,0,0,0,1,0,0,images/PRCL254636_1.jpg
+KNP246855,https://www.property.co.zw/for-sale/houses-knp246855,2026-11-20,140000.0,houses,3.0,1.0,150.0,,Harare,Braeside,-17.833174,31.059492,"Nostro Offers may be considered
+
+Viewing Wednesday 2:00 - 2:30pm - please call for your appointment and directions.
+
+Attention Investors this great passive",KNP246855_1.jpg|KNP246855_2.jpg|KNP246855_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,11.84939770159144,933.3333333333334,1,0,23,3.0,1,0,0,1,0,0,0,images/KNP246855_1.jpg
+PGP259064,https://www.property.co.zw/for-sale/townhouses-pgp259064,2026-11-21,120000.0,townhouses,3.0,2.0,170.0,,Harare,Westgate,-17.778443,30.960551,"A lovely cluster  home comprising a veranda, open plan lounge , dining room,  kitchen, family bathroom, 3 bedrooms (main a suite), single lock up garage, security",PGP259064_1.jpg|PGP259064_2.jpg|PGP259064_3.jpg,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,11.695247021764184,705.8823529411765,1,0,26,1.5,1,0,0,0,1,0,0,images/PGP259064_1.jpg

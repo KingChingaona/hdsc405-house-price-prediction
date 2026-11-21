@@ -1,0 +1,48 @@
+# Large non-essential data (not required for marking)
+images_original/
+data/raw/sample_listings/
+data/raw/house_urls_*.txt
+data/raw/failed_urls_scrape.txt
+data/raw/failed_urls_final.txt
+data/raw/sitemap_audit.txt
+data/raw/step3*.txt
+data/processed/multimodal_features.npz
+data/processed/listings.csv
+
+# Model weights (re-derivable by running src/09)
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment
+.venv/
+venv/
+env/

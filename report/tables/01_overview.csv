@@ -1,0 +1,9 @@
+Attribute,Value,Notes
+Total listings (clean),"2,950",After Step 7 cleaning
+Train / Val / Test,"2,360 / 295 / 295","80/10/10 split, random_state=42"
+Numeric features,40,Continuous + binary flags
+Categorical/text features,9,"city, suburb, house_type, description, photo paths"
+Photos available,2950,Every listing has ≥1 photo
+GPS coordinates present,1574,Zimbabwe bounding box filter applied
+Source,property.co.zw,Sitemap + live pagination + city paths
+Collection period,2026-11-20 → 2026-11-21,Recorded per listing

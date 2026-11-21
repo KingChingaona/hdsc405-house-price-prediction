@@ -1,0 +1,165 @@
+Sample URL: https://www.property.co.zw/for-sale/houses-ach225300
+Fetched at: 2026-11-20 10:17:53
+Response size: 423,859 chars
+======================================================================
+
+[1] PAGE IDENTITY
+  <title>    : 5 Bed Houses for Sale in Philadelphia | ACH225300
+  <h1> #1   : Philadephia House for Sale
+
+[2] JSON-LD STRUCTURED DATA
+  blocks found: 2
+  parsed objects: 13
+  top-level keys: ['@context', '@type', 'about', 'address', 'addressCountry', 'addressLocality', 'addressRegion', 'author', 'availability', 'datePosted', 'description', 'floorSize', 'identifier', 'image', 'item', 'itemListElement', 'logo', 'name', 'numberOfBedrooms', 'offers', 'position', 'price', 'priceCurrency', 'seller', 'serialNumber', 'unitText', 'url', 'value']
+
+[3] PRICE candidates
+
+[4] ROOM COUNTS candidates
+  bedrooms  : 5 Bed
+  bathrooms : NOT FOUND
+  garages   : NOT FOUND
+  lounges   : NOT FOUND
+
+[5] SIZE candidates
+  sqm   : NOT FOUND
+  acres : NOT FOUND
+  ha    : NOT FOUND
+
+[6] DESCRIPTION candidates
+  JSON-LD description (111 chars):
+    '5beds all ensuits, 4beds cottage, double lock up garage, borehole, walled and gated Deeds available on 3000sqm.'...
+  no class/id containing 'description' with >80 chars
+
+[7] IMAGE candidates
+  og:image meta tags: 1
+    https://www.property.co.zw/uploadedfiles/76/f9/3e/76f93e7b-411d-4259-83c8-b258ad00f35c_thumbnail591.webp
+  JSON-LD image entries: 21
+    https://www.property.co.zw/uploadedfiles/76/f9/3e/76f93e7b-411d-4259-83c8-b258ad00f35c_thumbnail695.webp
+    https://www.property.co.zw/uploadedfiles/67/d4/e9/67d4e92e-6fee-4098-84a9-e5af95c722f8_thumbnail695.webp
+    https://www.property.co.zw/uploadedfiles/1f/98/ab/1f98ab2f-afee-4aca-bf07-27a300f24652_thumbnail695.webp
+  gallery-like <img> candidates: 23
+    /fa_all/solid-square-ellipsis-vertical.svg
+    /uploadedfiles/76/f9/3e/76f93e7b-411d-4259-83c8-b258ad00f35c_thumbnail695.webp
+    /uploadedfiles/67/d4/e9/67d4e92e-6fee-4098-84a9-e5af95c722f8_thumbnail695.webp
+    /uploadedfiles/1f/98/ab/1f98ab2f-afee-4aca-bf07-27a300f24652_thumbnail695.webp
+    /uploadedfiles/a7/3e/78/a73e786c-397f-4895-89c7-fa47a2d9f0f9_thumbnail695.webp
+  CDN-style image URLs in HTML: 24
+    https://www.property.co.zw/uploadedfiles/76/f9/3e/76f93e7b-411d-4259-83c8-b258ad00f35c_thumbnail591.webp
+    https://www.property.co.zw/uploadedfiles/76/f9/3e/76f93e7b-411d-4259-83c8-b258ad00f35c_thumbnail428.webp
+    https://www.property.co.zw/uploadedfiles/c6/26/f0/c626f0b7-0a68-4add-8f27-e894654d77f8.webp
+    https://www.property.co.zw/uploadedfiles/76/f9/3e/76f93e7b-411d-4259-83c8-b258ad00f35c_thumbnail695.webp
+    https://www.property.co.zw/uploadedfiles/67/d4/e9/67d4e92e-6fee-4098-84a9-e5af95c722f8_thumbnail695.webp
+
+[8] LOCATION candidates
+  JSON-LD address: {"@type": "PostalAddress", "addressLocality": "Philadelphia", "addressRegion": "Harare North", "addressCountry": "Zimbabwe"}
+  nav link: 'For Sale\n             ▾'
+  nav link: 'Houses'
+  nav link: 'Townhouses & Complexes'
+  nav link: 'Land'
+  nav link: 'Stands & Residential Land'
+  nav link: 'Commercial & Industrial Land'
+  nav link: 'Farms & Agricultural Land'
+  nav link: 'Commercial Property'
+  nav link: 'Warehouses & Factories'
+  nav link: 'Shops & Retail Property'
+  nav link: 'Offices'
+  nav link: 'Hotels & Lodges'
+  nav link: 'Flats & Apartments'
+  nav link: 'Garden Flats'
+  nav link: 'To Rent\n             ▾'
+  nav link: 'Houses'
+  nav link: 'Townhouses & Complexes'
+  nav link: 'Cottages'
+  nav link: 'Commercial Property'
+  nav link: 'Offices'
+  nav link: 'Shops & Retail Property'
+  nav link: 'Warehouses & Factories'
+  nav link: 'Flats & Apartments'
+  nav link: 'Garden Flats'
+  nav link: 'Land'
+  nav link: 'Farms & Agricultural Land'
+  nav link: 'Rooms'
+  nav link: 'Short Term'
+  nav link: 'Projects\n             ▾'
+  nav link: 'New Projects'
+  nav link: 'Communities'
+  nav link: 'Market insights\n             ▾'
+  nav link: 'Property prices'
+  nav link: 'Real estate index'
+  nav link: 'Home loan calculator'
+  nav link: 'Resources\n             ▾'
+  nav link: 'News'
+  nav link: 'Magazine'
+  nav link: 'Neighborhoods'
+  nav link: 'Showdays'
+  nav link: 'Request property'
+  nav link: 'Home loan'
+  nav link: 'Valuation'
+  nav link: 'Home security'
+  nav link: 'Neighborhoods'
+  nav link: 'List Privately'
+  nav link: 'Currency'
+  nav link: 'USD'
+  nav link: 'ZiG'
+  nav link: 'For Sale ▾'
+  nav link: 'Houses'
+  nav link: '> Townhouses & Complexes'
+  nav link: 'Land'
+  nav link: '> Stands & Residential Land'
+  nav link: '> Commercial & Industrial Land'
+  nav link: '> Farms & Agricultural Land'
+  nav link: 'Commercial Property'
+  nav link: '> Warehouses & Factories'
+  nav link: '> Shops & Retail Property'
+  nav link: '> Offices'
+  nav link: '> Hotels & Lodges'
+  nav link: 'Flats & Apartments'
+  nav link: '> Garden Flats'
+  nav link: 'To Rent ▾'
+  nav link: 'Houses'
+  nav link: '> Townhouses & Complexes'
+  nav link: '> Cottages'
+  nav link: 'Commercial Property'
+  nav link: '> Offices'
+  nav link: '> Shops & Retail Property'
+  nav link: '> Warehouses & Factories'
+  nav link: 'Flats & Apartments'
+  nav link: '> Garden Flats'
+  nav link: 'Land'
+  nav link: '> Farms & Agricultural Land'
+  nav link: 'Rooms'
+  nav link: 'Short Term'
+  nav link: 'Projects ▾'
+  nav link: 'New Projects'
+  nav link: 'Communities'
+  nav link: 'Market insights ▾'
+  nav link: 'Property prices'
+  nav link: 'Real estate index'
+  nav link: 'Home loan calculator'
+  nav link: 'Resources ▾'
+  nav link: 'News'
+  nav link: 'Magazine'
+  nav link: 'Neighborhoods'
+  nav link: 'Showdays'
+  nav link: 'Request property'
+  nav link: 'Home loan'
+  nav link: 'Valuation'
+  nav link: 'Home security'
+  nav link: 'List PrivatelyNEW'
+  nav link: 'Account ▾'
+  nav link: 'USD ▾'
+  nav link: 'USD'
+  nav link: 'ZiG'
+  nav link: 'Houses for Sale'
+  nav link: 'Harare'
+  nav link: 'Harare North'
+  nav link: 'Philadelphia'
+  nav link: '5 bedroom'
+
+[9] AGENT / AGENCY candidates
+  agent link: 'Access Homes 23 ads' -> /estate-agents/access-homes
+
+[10] DATE / LAST UPDATED candidates
+  match: NOT FOUND
+
+[11] STRUCTURAL SUMMARY (top-level containers)
