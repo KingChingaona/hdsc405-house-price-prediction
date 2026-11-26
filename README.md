@@ -4,75 +4,40 @@
 
 **Code repository:** https://github.com/KingChingaona/hdsc405-house-price-prediction
 
-A multimodal deep learning project that predicts asking prices of
-Zimbabwean residential properties by fusing tabular features, image
-features (CNN), and text features (transformer).
+This project explores how accurately we can predict the asking prices of residential properties in Zimbabwe by combining standard house features (like bedrooms and location) with the actual photos and text descriptions from the listings.
 
-## Abstract
+We collected 2,950 unique listings from property.co.zw using a custom web scraper. Note that the original brief asked for 6,000 listings, but a revised requirement of 2,400 was communicated by the course supervisor. Our cleaned dataset of 2,950 listings comfortably exceeds this revised target by 550.
 
-We collect **2,950 unique listings** from
-[property.co.zw](https://www.property.co.zw/houses-for-sale) via a
-robots-compliant scraper. The original brief specified 6,000 listings; a
-revised requirement of **2,400** was communicated by the course supervisor.
-Our final dataset is 2,950 listings after cleaning, exceeding the revised
-target by 550.
+The model is a three-branch neural network. It uses structured tabular data (bedrooms, floor size, location), frozen ResNet18 image features extracted from the photos, and frozen MiniLM text embeddings from the descriptions. By using a stacked-residual approach (a Ridge baseline plus a neural correction), the multimodal model achieves a test R² of 0.7873. This is an improvement of +3.25 percentage points over the Ridge baseline alone (R² = 0.7548).
 
-The model is a three-branch neural network combining structured predictors
-(bedrooms, floor size, location), frozen ResNet18 image features, and frozen
-MiniLM text embeddings. Using a stacked-residual architecture (Ridge
-baseline + neural correction), the multimodal model achieves
-**test R² = 0.7873**, improving on a Ridge baseline (R² = 0.7548) by
-**+3.25 percentage points**.
+The repository is organized to keep the data, code, and results separate. The final cleaned dataset (listings_clean.csv, the 80/10/10 train/val/test splits, and the data dictionary) lives in data/processed/. The house photos are saved in images/, named using the pattern {listing_id}_{n}.jpg so they can be matched back to the CSV. All the collection, cleaning, and modeling scripts are in src/, numbered from 01 to 09 so they can be run in order. The interactive Jupyter versions of those scripts are in notebooks/. Finally, the report/ folder contains the final 6-page PDF, the LaTeX source, and all the generated figures and tables. (There are also intermediate files in data/raw/, but those are excluded from Git to keep things clean).
 
-## Repository layout
+To run the code, you will need Python installed. Install the dependencies with:
 
-```text
-house-price-project/
-├── README.md                   ← this file
-├── PROJECT_LOG.md              ← step-by-step methodology record
-├── requirements.txt            ← Python dependencies
-├── .gitignore                  ← excludes large/derived files from git
-├── .gitattributes              ← Git LFS tracking for images
-│
-├── src/                        ← pipeline scripts (numbered, runnable)
-│   ├── 01_sitemap_audit.py
-│   ├── 02_discover_live_urls.py
-│   ├── 02b_discover_townhouses.py
-│   ├── 02c_expand_url_pool.py
-│   ├── 03_inspect_detail_page.py
-│   ├── 04_scraper.py
-│   ├── 05_validate_dataset.py
-│   ├── 06_clean_and_split.py
-│   ├── 07_eda_tables.py
-│   ├── 08_linear_baseline.py
-│   └── 09_multimodal_model.py
-│
-├── notebooks/                  ← Jupyter wrappers around the scripts
-│   ├── 01_data_cleaning.ipynb
-│   ├── 02_eda.ipynb
-│   ├── 03_linear_baseline.ipynb
-│   └── 04_multimodal_model.ipynb
-│
-├── data/
-│   ├── raw/                    ← intermediate URL lists & debug (mostly gitignored)
-│   └── processed/              ← deliverables:
-│       ├── listings_clean.csv         (2,985 rows — the dataset)
-│       ├── train.csv / val.csv / test.csv   (80/10/10 split with log_price)
-│       ├── data_dictionary.md
-│       ├── cleaning_log.txt
-│       ├── validation_report.txt
-│       └── outliers_flagged.csv
-│
-├── images/                     ← 8,706 JPEG photos (compressed 512×512, Q75)
-│                                  filenames: {listing_id}_{n}.jpg
-│
-└── report/
-    ├── HDSC405_House_Price_Report.pdf   ← FINAL REPORT
-    ├── report.md                        ← Markdown source
-    ├── report.tex                       ← LaTeX source
-    ├── linear_baseline_metrics.csv
-    ├── multimodal_metrics.csv
-    ├── model_comparison.csv
-    ├── tables.md                        ← EDA tables in Markdown
-    ├── tables/                          ← 6 EDA tables (CSV)
-    └── figures/                         ← 13 PNG figures + UZ logo
+    python -m pip install -r requirements.txt
+
+If you are running this in an Anaconda environment, you also need to set this environment variable once per terminal session to avoid an OpenMP DLL clash with PyTorch:
+
+    set KMP_DUPLICATE_LIB_OK=TRUE
+
+The scripts in src/ should be run in numerical order. They are designed to be resumable, so if the connection drops or the script is stopped, you can just run it again. To collect the data and build the models from scratch, run these commands:
+
+    python src\01_sitemap_audit.py
+    python src\02_discover_live_urls.py
+    python src\02b_discover_townhouses.py
+    python src\02c_expand_url_pool.py
+    python src\03_inspect_detail_page.py
+    python src\04_scraper.py
+    python src\05_validate_dataset.py
+    python src\06_clean_and_split.py
+    python src\07_eda_tables.py
+    python src\08_linear_baseline.py
+    python src\09_multimodal_model.py
+
+The full scrape (04_scraper.py) and the multimodal feature extraction (09_multimodal_model.py) take the longest on their first run (roughly 90 and 20 minutes respectively). Subsequent runs use local caches. If you prefer to look at the analysis interactively, the notebooks/ folder mirrors these scripts—just run jupyter notebook in the project root.
+
+On the methodology side, the scraper identifies itself in the User-Agent header and pauses for 1.5 seconds between every request. It only crawls public, robots-allowed paths, and the collection date is saved for every listing. After cleaning, the 2,950 listings are split 80/10/10 into train (2,360), validation (295), and test (295) sets. The linear baseline is a Ridge regression using 40 features (8 numeric, 3 categorical encoded via TargetEncoder, and 29 binary flags) predicting the log-price. The multimodal model uses that baseline's predictions and trains a neural network to predict the residual (the error) using the image and text features.
+
+If you want to look at the results quickly, check the report/report.pdf for the findings, PROJECT_LOG.md for the step-by-step audit trail of how the project was built, data/processed/data_dictionary.md for the column definitions, or report/model_comparison.csv for the raw metrics.
+
+King T Chingaona — king.chingaona@students.uz.ac.zw
