@@ -1,6 +1,6 @@
 # HDSC405 — Predicting House Prices in Zimbabwe
 
-**King T Chingaona** · R234715K · HDSC405 Deep Learning · 2026-11-27
+**King T Chingaona** · R234715K · HDSC405 Deep Learning · University Of Zimbabwe · 2026-11-27 
 
 **Code repository:** https://github.com/KingChingaona/hdsc405-house-price-prediction
 
